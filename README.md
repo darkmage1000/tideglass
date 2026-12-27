@@ -1,18 +1,22 @@
 # Tideglass · Wild Tides
 
-A third-person action roguelite for Windows. Fight solo or form a crew of up to four. Clear six worlds, build up relics, and decide at every third gate whether to sail home or face the next guardian.
+A third-person action roguelite for Windows. Fight solo or form a crew of up to four. Pick from five heroes, unlock a sixth and explore 12 worlds. Every third gate lets you sail home with a win or keep building your run. After the sixth gate you can take your relics into Infinity.
 
-[Explore the worlds and watch gameplay](https://darkmage1000.github.io/tideglass/) · [Compare the five heroes](https://darkmage1000.github.io/tideglass/portraits.html?v=6&duo)
+[Watch gameplay](https://darkmage1000.github.io/tideglass/?v=7) · [Try the 50 move previews](https://darkmage1000.github.io/tideglass/?v=7&hero=nyx&move=cloudburst#heroes) · [Explore the worlds](https://darkmage1000.github.io/tideglass/?v=7&map=saltwake-harbor#worlds) · [Compare the five heroes](https://darkmage1000.github.io/tideglass/portraits.html?v=7&duo)
 
 [Download the Windows playtest](https://github.com/darkmage1000/tideglass/releases/latest/download/Tideglass-Wild-Tides-Windows.zip) · [Release notes and checksums](https://github.com/darkmage1000/tideglass/releases)
 
-Extract the whole ZIP, then open **Tideglass.exe**. Choose a hero and press **Enter**. Your solo game saves on your PC. Press **Esc** to open the menu and **Ctrl+Q** there to quit.
+Extract the whole ZIP, then open **Tideglass.exe**. Choose a hero and press **Enter** or **A** on an Xbox-style controller. Your solo game saves on your PC. Press **Esc** to open the menu and **Ctrl+Q** there to quit.
+
+Press **L** or **RT** at the roster to preview techniques. Pick three regular moves in Compact or keep five in Classic. Beat guardians on different maps with the same hero to unlock alternate techniques.
+
+Open Settings with **F1** or **Menu** on the roster. Try Auto for adaptive resolution, or choose a preset from Low to Ultra. Press **F2** during a run to check your frame rate.
 
 ![The crew in celestial regalia](media/celestial.webp)
 
 ## Playing together
 
-Each player needs the same version. Choose a hero and press **H** to host, then **C** to copy the invitation. Send it privately to your friends. They copy the entire invitation and press **J** at hero selection. The host sets the rules and presses **Enter** to start.
+Each player needs the same version. Choose a hero and press **H** to host, then **C** to copy the invitation. Send it privately to your friends. They copy the entire invitation and press **J** at hero selection. The host sets the rules and presses **Enter** to start. The game uses temporary Cloudflare Quick Tunnels for online play. The room closes when the host leaves.
 
 ## Feedback
 
