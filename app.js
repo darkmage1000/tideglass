@@ -40,10 +40,14 @@ function selector(id,rows,select){
 }
 selector('roster',heroes,([name,role,text,move,action,ultimate,finish,time,color])=>{
  $('heroes').style.setProperty('--accent',color)
- $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp'
+ $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp?v=6'
  $('heroImage').alt=name+' · '+role
  $('heroName').textContent=name
  $('heroRole').textContent=role
+ const portrait=$('portrait')
+ portrait.hidden=false
+ portrait.href='portraits.html?v=6#'+name.toLowerCase()
+ portrait.textContent='See '+name+' up close ↗'
  $('heroText').textContent=text
  $('heroMoves').replaceChildren(...[move,action,ultimate+' · Ultimate',finish].map((str,i)=>{
   const el=document.createElement(i%2?'dd':'dt')
@@ -51,11 +55,11 @@ selector('roster',heroes,([name,role,text,move,action,ultimate,finish,time,color
   return el
  }))
  $('heroClip').dataset.movie=time
- $('heroClip').href='media/playtest.mp4#t='+time
+ $('heroClip').href='media/playtest.mp4?v=6#t='+time
  $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
 })
 selector('atlas',maps,([name,text,alt],i)=>{
- $('mapImage').src='media/map-'+(i+1)+'.webp'
+ $('mapImage').src='media/map-'+(i+1)+'.webp?v=6'
  $('mapImage').alt=alt
  $('mapTitle').textContent=name
  $('mapText').textContent=text
@@ -69,7 +73,7 @@ function show(text,movie){
  modal.showModal()
 }
 document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{
- image.src='media/'+b.dataset.photo+'.webp'
+ image.src='media/'+b.dataset.photo+'.webp?v=6'
  image.alt=b.dataset.caption
  show(image.alt,false)
 }))

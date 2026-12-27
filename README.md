@@ -2,7 +2,11 @@
 
 A third-person action roguelite for Windows. Fight solo or form a crew of up to four. Clear six worlds, build up relics, and decide at every third gate whether to sail home or face the next guardian.
 
-[Explore the worlds and watch gameplay](https://darkmage1000.github.io/tideglass/) · [Windows releases](https://github.com/darkmage1000/tideglass/releases)
+[Explore the worlds and watch gameplay](https://darkmage1000.github.io/tideglass/) · [Compare the five heroes](https://darkmage1000.github.io/tideglass/portraits.html?v=6&duo)
+
+[Download the Windows playtest](https://github.com/darkmage1000/tideglass/releases/latest/download/Tideglass-Wild-Tides-Windows.zip) · [Release notes and checksums](https://github.com/darkmage1000/tideglass/releases)
+
+Extract the whole ZIP, then open **Tideglass.exe**. Choose a hero and press **Enter**. Your solo game saves on your PC. Press **Esc** to open the menu and **Ctrl+Q** there to quit.
 
 ![The crew in celestial regalia](media/celestial.webp)
 
