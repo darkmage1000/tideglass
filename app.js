@@ -1,13 +1,19 @@
 'use strict'
 const $=id=>document.getElementById(id)
 const heroes=[
- ['Aria','Tide lancer','Sweep through a crowd with a spear, drag stragglers into a whirlpool and dive back into the fight.','Riptide','Spin the spear with both hands to send out a turquoise wave.','Sunfall','Bring the spear down hard. Enemies at the center take extra damage.',2.56,'#6af5de'],
- ['Vespa','Crimson dancer','Cut a path through a pack with twin blades. Stay close and keep moving as the blades leave crimson echoes.','Crosscut','Slice through a crowd and come out on the other side.','Blood moon','Carry four slashes with you as you move.',14.86,'#ff889c'],
- ['Lyra','Moon archer','Line up a pack from across the clearing and send a piercing arrow through it. Leap away before the survivors close in.','Volley','Scatter seven arrows that seek their own targets.','Eclipse','Strike a distant pack twice with a circle of moonlight.',18.49,'#cfb9ff'],
- ['Kaia','Sun breaker','Bring a war hammer into the thick of the fight. Finish your combo for armor and hold your ground.','Quake','Smash the ground in a wide cone in front of you.','Cataclysm','Break the earth and gain a brief window of protection.',23.45,'#ffdc88'],
- ['Nyx','Storm witch','Cast from a pair of floating rune rings. Mark enemies with lightning, then detonate a whole pack at once.','Discharge','Trigger every active mark in one burst.','Tempest','Chain three lightning strikes through the crowd and prime fresh marks.',32.03,'#88dfff']
+ ["Aria","Tide lancer","Pull a pack into Undertow and cut through it with Riptide. Chain three spear strikes to catch a runner with the final throw.",2.56,"#6af5de"],
+ ["Vespa","Crimson dancer","Slice through a wounded foe with Crosscut. A kill lets you dash again. Step sideways after casting Red thread to steer its returning blade.",14.86,"#ff889c"],
+ ["Lyra","Moon archer","Leap clear with Backspring and line up a Star lance. Beyond 14 metres, the shot hits harder and scatters gold feathers.",18.49,"#cfb9ff"],
+ ["Kaia","Sun breaker","Stun a charging pack with the first swing of Afterbeat. The second lands in the same spot. Drop Bastion to shelter your crew.",23.45,"#ffdc88"],
+ ["Nyx","Storm witch","Spread marks through the crowd with Relay. Detonate them with Discharge, then use Overload to reset it for another burst.",32.03,"#88dfff"]
 ]
-const skills=[[["Spear","Hold for a three-strike combo"],["Trident","Launch three piercing lances"],["Riptide","Spin and send out a tidal wave","High tide","Wider wave, 1 less damage"],["Breakwater","Dash through enemies"],["Glass rain","Rain spears on a target","Sea spray","Rain at your feet, faster recast"],["Undertow","Pull foes into a whirlpool","Ripstream","Pull foes together 5 m ahead"],["Sunfall","Slam a spear. Extra damage at center"]],[["Twin cut","Alternate saber cuts and echoes"],["Blood fan","Throw five crimson knives"],["Red tide","Spin two blades into a nova","Briar arc","Closer wave, 2 extra damage"],["Crosscut","Slice through a crowd"],["Blade rain","Call down crimson blades","Red veil","Wider blade rain at your feet"],["Night silk","Gather foes into a vortex","Red snare","Tight vortex, faster recast"],["Blood moon","Carry four slashes as you move"]],[["Longbow","Hold to fire piercing arrows"],["Volley","Scatter seven homing arrows"],["Moonwake","Push back a surrounding pack","Moonbow","Wider wave, 2 less damage"],["Star flight","Dash through an enemy line"],["Star shower","Mark a zone for falling stars","Stardust","Wider shower, slower recast"],["Gravity","Pull foes into a gravity well","Dark star","Pull foes together 14 m ahead"],["Eclipse","Eclipse a distant pack twice"]],[["Maul","Finish a combo to gain armor"],["Quake","Slam the earth in a wide cone"],["Fault line","Swing the hammer in a circle","Aftershock","Closer wave, 3 extra damage"],["Ram","Charge through a crowd"],["Sun forge","Drop hammers on the pack","Anvilfall","Drop heavy hammers 5 m ahead"],["Iron well","Crush enemies in a vortex","Lodestone","Wider vortex, slower recast"],["Cataclysm","Shatter rock and gain 2.6 s armor"]],[["Spark","Arc lightning and mark targets"],["Discharge","Detonate all live marks"],["Surge","Release a ring of lightning","Arc light","Wider wave, 2 less damage"],["Flash","Flash through enemy lines"],["Bolt storm","Summon a lightning storm","Cloudburst","Tight storm, faster recast"],["Flux","Trap foes in a magnetic field","Polarity","Pull foes together 9 m ahead"],["Tempest","Arc three times and prime all marks"]]]
+const skills=[
+ [["Spear","Throw a spear on the third strike"],["Trident","Launch three piercing lances"],["Riptide","Spin and send out a tidal wave","High tide","Wider wave, 1 less damage"],["Breakwater","Drive your spear through a pack"],["Glass rain","Rain five volleys on a target","Sea spray","Rain at your feet, faster recast"],["Undertow","Pull foes into a whirlpool","Ripstream","Pull foes together 5 m ahead"],["Sunfall","Slam hardest near the center"]],
+ [["Twin cut","Throw two blades on the third strike"],["Blood fan","Throw five crimson knives"],["Hurricane","Move through foes with three cuts","Briar arc","Tight flurry, harder last cut"],["Crosscut","Dash through foes. Kills reset it"],["Red thread","Move to redirect the returning cut","Red veil","Twin cuts at your starting spot"],["Blood pact","Melee hits heal and hasten Crosscut","Quick pact","Tighter blades, faster recast"],["Blood moon","Move while slashing four times"]],
+ [["Longbow","Arrows hit harder beyond 14 m"],["Volley","Fan seven arrows toward foes"],["Star fan","Fire twelve arrows around you","Moonbow","Longer flight, 2 less damage"],["Backspring","Leap back and fire a covering shot"],["Star lance","Pierce a line up to 34 m away for extra damage beyond 14 m","Stardust","Wider star lance, slower recast"],["Moon trap","Trap foes for extra arrow damage","Dark star","Plant a trap 14 m ahead"],["Eclipse","Strike a distant group twice"]],
+ [["Maul","Land the third blow to gain armor"],["Quake","Slam the ground for armor on hit"],["Afterbeat","Stun, then strike the same spot","Aftershock","Tight quake, stronger second hit"],["Ram","Charge forward to stun and gain armor"],["Fault line","Stun foes with four ground ruptures","Anvilfall","Wider cracks on a shorter path"],["Bastion","Shield allies inside, then erupt","Citadel","Wider shield, slower recast"],["Cataclysm","Smash the ground for 2.6 s of armor"]],
+ [["Spark","Chain lightning to mark up to three foes"],["Discharge","Detonate every active mark"],["Overload","Mark foes to reset Discharge","Arc light","Wider arcs, 2 less damage"],["Flash","Dash through foes to add two marks"],["Relay","Mark up to five foes twice","Cloudburst","Shorter jumps, faster recast"],["Live wire","Mark foes inside an electric grid","Polarity","Set a live grid 9 m ahead"],["Tempest","Strike three times and fill all marks"]]
+]
 const maps=[
  ['Bellwind Vale','Pull the pack through the orchard and cross the mill stream for a burst of stamina.','Windmills and orchards in Bellwind Vale'],
  ['The Glasswild','Sprint across the frozen river to outrun the pack. Use your new air jump to turn back on the hunters.','An aurora over a frozen valley'],
@@ -52,7 +58,7 @@ function selector(id,rows,select){
 function showMoves(hero){
  const bar=$('skillRow')
  const names=skills[hero]
- const order=[2,3,1,1,1]
+ const order=[2,4,4,5,4]
  const buttons=names.map(([title],i)=>{
   const b=document.createElement('button')
   b.type='button'
@@ -91,24 +97,24 @@ function showMoves(hero){
  firstSelection=false
  activate(requested<0?order[hero]:requested)
 }
-selector('roster',heroes,([name,role,text,move,action,ultimate,finish,time,color],index)=>{
+selector('roster',heroes,([name,role,text,time,color],index)=>{
  $('heroes').style.setProperty('--accent',color)
- $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp?v=9'
+ $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp?v=022'
  $('heroImage').alt=name+' · '+role
  $('heroName').textContent=name
  $('heroRole').textContent=role
  const portrait=$('portrait')
  portrait.hidden=false
- portrait.href='portraits.html?v=9#'+name.toLowerCase()
+ portrait.href='portraits.html?v=022#'+name.toLowerCase()
  portrait.textContent='See '+name+' up close ↗'
  $('heroText').textContent=text
  showMoves(index)
  $('heroClip').dataset.movie=time
- $('heroClip').href='media/playtest.mp4?v=9#t='+time
- $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
+ $('heroClip').href='media/playtest.mp4?v=022#t='+time
+ $('heroClip').querySelector('span').textContent='Watch '+name+' in the trailer'
 })
 selector('atlas',maps,([name,text,alt],i)=>{
- $('mapImage').src='media/map-'+(i+1)+'.webp?v=9'
+ $('mapImage').src='media/map-'+(i+1)+'.webp?v=022'
  $('mapImage').alt=alt
  $('mapPosition').textContent=String(i+1).padStart(2,'0')+' / 12'
  $('mapExpand').dataset.photo='map-'+(i+1)
@@ -142,7 +148,7 @@ function openCast(hero,i,alternate){
  upgraded=Boolean(alternate&&form)
  const slot=upgraded?({2:7,4:8,5:9})[i]:i
  const which=heroes[hero][0]
- drill.style.setProperty('--accent',heroes[hero][8])
+ drill.style.setProperty('--accent',heroes[hero][4])
  $('castHero').textContent=which
  $('castCount').textContent=(i+1)+' / 7'
  $('castName').textContent=upgraded?form:name
@@ -150,7 +156,7 @@ function openCast(hero,i,alternate){
  $('swapCast').hidden=!form
  $('swapCast').textContent=form?'Play '+(upgraded?name:form):''
  castFilm.pause()
- castFilm.src='media/cast-'+slug(which)+'-'+slot+'.mp4?v=9'
+ castFilm.src='media/cast-'+slug(which)+'-'+slot+'.mp4?v=022'
  castFilm.setAttribute('aria-label',which+' performing '+(upgraded?form:name))
  castFilm.playbackRate=$('castSlow').getAttribute('aria-pressed')==='true' ? .5 : 1
  castFilm.loop=!window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -188,7 +194,7 @@ drill.addEventListener('close',()=>{
 })
 drill.addEventListener('click',e=>{if(e.target===drill)drill.close()})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=9#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=022#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -210,14 +216,14 @@ function show(text,movie){
  modal.showModal()
 }
 document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{
- image.src='media/'+b.dataset.photo+'.webp?v=9'
+ image.src='media/'+b.dataset.photo+'.webp?v=022'
  image.alt=b.dataset.caption
  show(image.alt,false)
 }))
 document.querySelectorAll('[data-movie]').forEach(b=>b.addEventListener('click',e=>{
  if(e.metaKey||e.altKey||e.ctrlKey||e.shiftKey)return
  e.preventDefault()
- show('Wild Tides · Gameplay reel',true)
+ show('Wild Tides · Original gameplay trailer',true)
  video.currentTime=Number(b.dataset.movie)
  video.play().catch(()=>{})
 }))
@@ -299,8 +305,8 @@ selector('wardrobes',clothes,([hero,name,description,color])=>{
  spin.pause()
  wanted=null
  const stem='ascend-'+hero.toLowerCase()
- turnURL='media/'+stem+'.mp4?v=9'
- spin.poster='media/'+stem+'.webp?v=9'
+ turnURL='media/'+stem+'.mp4?v=022'
+ spin.poster='media/'+stem+'.webp?v=022'
  spin.setAttribute('aria-label',hero+' wearing '+name)
  spin.removeAttribute('src')
  spin.preload='none'

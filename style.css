@@ -142,6 +142,9 @@ body{font-size:1rem}.shell{width:89%}nav .brand{font-size:1.14rem;gap:.3rem}nav 
 .masthead{padding-top:19rem;min-height:740px}.mast-copy{position:relative}.sky{height:56%;object-position:81% top}
 #intro:after{background:linear-gradient(0deg,var(--ink) 44%,#061523b5 53%,transparent 69%)}
 .kicker{font-size:.84rem;margin-bottom:.85rem;letter-spacing:.13em}
+#intro .kicker{font-size:clamp(.68rem,3vw,.81rem);letter-spacing:.075em;text-shadow:0 1px 4px var(--ink)}
+#intro .kicker:before{display:none}
+.small-cta{white-space:nowrap}
 h1{font-size:18.7vw}h1 span{font-size:.231em}.lead{font-size:1.02rem;margin:1.1rem 0 1.45rem}
 .actions{gap:.9rem}.actions .cta{width:100%}.watch{margin:auto}.play{height:2.05rem;width:2.05rem}
 .caption{font-size:.875rem;text-align:center}.caption b{margin:0 .22rem}
@@ -222,7 +225,7 @@ footer .shell{flex-wrap:wrap;gap:1.25rem}footer .brand{width:100%}
  .move #moveType{font-size:.69rem}
  .move p{font-size:.95rem}
 }
-@media(max-width:360px){.world-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.move{min-height:11rem}}
+@media(max-width:360px){.world-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.move{min-height:11rem}nav .brand{font-size:1rem}nav .brand img{width:1.4rem}#menu,.small-cta{padding:.5rem;font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){.skill-row i,.crew-shot img{transition:none}}
 
 /* Technique player, with no extra media requests on first load. */
