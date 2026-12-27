@@ -271,3 +271,36 @@ footer .shell{flex-wrap:wrap;gap:1.25rem}footer .brand{width:100%}
  .drill-entry{padding:.52rem .91rem}.drill-entry h3{font-size:1.63rem}
  .drill-entry p{font-size:.86rem}
 }
+
+/* Ascension */
+#ascension{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1fr);grid-template-rows:1fr auto auto 1.1fr;column-gap:clamp(2rem,7vw,7.25rem);padding:clamp(2.6rem,5vw,5rem) 0;border-bottom:1px solid var(--hair);scroll-margin-top:.5rem}
+#ascension .kicker{grid-column:2;align-self:end;color:var(--gold);margin-bottom:1rem}
+#wardrobes{grid-column:2}
+.turntable{grid-column:1;grid-row:1/5;align-self:center;max-width:min(100%,61svh);width:100%;justify-self:center;position:relative;background:#04111e;border:1px solid var(--hair)}
+.turntable:before,.turntable:after{content:"";position:absolute;inset:-1px auto auto -1px;width:1.7rem;height:1.7rem;border-color:var(--accent);border-style:solid;border-width:2px 0 0 2px;z-index:2;pointer-events:none}
+.turntable:after{inset:auto -1px -1px auto;transform:rotate(.5turn)}
+.stagewear{position:relative}
+#spin{display:block;cursor:pointer;width:100%;height:auto;aspect-ratio:6/7;object-fit:contain}
+#viewStitch{position:absolute;top:.65rem;right:.7rem;display:grid;place-items:center;width:2.8rem;height:2.8rem;color:var(--cream);background:#04111ed1;border-radius:50%;cursor:zoom-in}
+#viewStitch:hover{color:var(--accent)}
+.transport{display:flex;align-items:center;gap:.66rem;padding:.31rem 1.13rem}
+#spinPlay{display:flex;align-items:center;gap:.55rem;min-width:6.9rem;color:var(--accent);font-size:.95rem;font-weight:640;min-height:2.85rem}
+#spinPlay svg{width:.93rem;height:.93rem}
+#spinPlay[data-active=true] svg{visibility:hidden}
+#spinPlay[data-active=true]:before{content:"";position:absolute;width:.33rem;height:.82rem;border-inline:.22rem solid}
+#spinSeek{flex:1;min-width:0;accent-color:var(--accent);height:2.2rem;cursor:ew-resize}
+.raiment,.earn{grid-column:2;align-self:start}
+.raiment h3{font-size:clamp(2.55rem,4vw,4.45rem);margin:clamp(1.5rem,2.7vw,2.75rem) 0 1.1rem;color:var(--cream)}
+.raiment p{font-size:1.14rem;min-height:5.5em}
+.earn h4{color:var(--accent);font-size:1.06rem;margin:1rem 0 .38rem}
+.earn p{font-size:1rem}
+@media(max-width:830px){
+ #ascension{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;padding:1.75rem 0 2.25rem}
+ #ascension .kicker,#wardrobes,.raiment,.earn{grid-column:1}
+ #ascension .kicker{margin-bottom:.17rem}
+ .turntable{grid-row:3;margin-top:1.1rem;max-width:min(100%,60svh)}
+ .raiment h3{margin:1.3rem 0 .66rem;font-size:clamp(2.15rem,6vw,3.25rem)}
+ .raiment p{min-height:unset;font-size:1.03rem}
+ .transport{padding:.12rem 1rem}
+ #spinPlay{font-size:.9rem;min-width:6.2rem}
+}
