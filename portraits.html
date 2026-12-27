@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaia &amp; Nyx · Tideglass</title>
+<meta name="theme-color" content="#061523">
+<meta name="description" content="Turn Kaia and Nyx through five camera angles from the Wild Tides playtest.">
+<link rel="icon" href="crest.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:950px;padding:clamp(2rem,5vw,4.5rem) 0 3.5rem;text-align:center;margin:auto}
+.brand{gap:.6rem}.brand img{width:30px}nav{height:4.6rem}nav>a:last-child{color:var(--aqua);font-size:.95rem}
+h1{font:normal clamp(2.4rem,5vw,4rem)/1.12 var(--display);letter-spacing:-.05em;margin:0 0 .55em}
+h2{font-size:clamp(1.8rem,3.6vw,2.65rem);margin:.48em 0 .2em}
+.duet{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.56rem,2vw,2rem);--angle:0}
+article a{display:block;aspect-ratio:8/9;overflow:hidden;border-bottom:2px solid var(--accent);background:#12284d}
+article img{width:500%;height:100%;transform:translateX(calc(-20% * var(--angle)));object-fit:fill}
+article p{font-size:clamp(.68rem,1.5vw,.91rem);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.turn{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:1.8rem 0 .8rem}
+.turn button{width:clamp(51px,12vw,90px);height:48px;display:grid;place-items:center;font-size:1rem;border-bottom:2px solid var(--hair);color:var(--text);background:#0c2133}
+.turn button[aria-pressed=true]{color:var(--ink);background:var(--aqua)}
+.detail{font-size:.96rem;margin:1.2em auto 2.5em;max-width:34rem}main>a{color:var(--gold);font-weight:600}
+@media(max-width:520px){.shell{width:93%}.brand{font-size:1.1rem}.turn{gap:.28em}.turn button{font-size:.9rem}.detail{font-size:.9rem;max-width:21rem}}
+</style>
+</head>
+<body>
+<nav class="shell"><a class="brand" href="./"><img src="crest.svg" alt="">Tideglass</a><a href="./#heroes">All heroes ↗</a></nav>
+<main class="shell">
+<p class="kicker">Wild Tides</p><h1>Hero portraits</h1>
+<div class="duet">
+<article style="--accent:#f4cd7f"><a href="media/portrait-kaia.png?v=2"><img alt="Kaia in five views" src="media/portrait-kaia.png?v=2"></a><h2>Kaia</h2><p>Sun breaker</p></article>
+<article style="--accent:#f6a6ea"><a href="media/portrait-nyx.png?v=2"><img alt="Nyx in five views" src="media/portrait-nyx.png?v=2"></a><h2>Nyx</h2><p>Storm witch</p></article>
+</div>
+<div class="turn" role="group" aria-label="Camera angle">
+<button data-index="4" aria-pressed="false">−90°</button><button data-index="2" aria-pressed="false">−45°</button><button data-index="0" aria-pressed="true">Front</button><button data-index="1" aria-pressed="false">45°</button><button data-index="3" aria-pressed="false">90°</button>
+</div>
+<p class="detail">Choose an angle to turn both heroes. Tap a portrait for all five views at full size.</p>
+<a href="./#heroes">Meet the rest of the crew →</a>
+</main>
+<script>
+const turn=document.querySelector('.duet'), buttons=document.querySelectorAll('.turn button')
+for (const b of buttons) b.addEventListener('click',()=>{
+ for(const other of buttons)other.setAttribute('aria-pressed',String(other===b))
+ turn.style.setProperty('--angle',b.dataset.index)
+})
+</script>
+</body></html>
