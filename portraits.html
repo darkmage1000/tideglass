@@ -25,9 +25,25 @@ article p{font-size:clamp(.67rem,1vw,.85rem);letter-spacing:.085em;text-transfor
 .turn button[aria-pressed=true]{color:var(--ink);background:var(--aqua)}
 .detail{font-size:1rem;margin:1em auto .2rem;max-width:34rem}
 main>a{display:inline-block;margin-top:2.3rem;color:var(--gold);font-weight:600}
-#closeup{width:min(92vw,67vh,780px);border:1px solid var(--hair);background:var(--ink);color:var(--cream);margin:auto;padding:0}
-#closeup .crop{cursor:auto}
-#closeup form{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem}
+#closeup{border:1px solid var(--hair);background:var(--ink);color:var(--cream);margin:auto;padding:0}
+#closeup{width:min(94vw,calc((100svh - 9rem)*.88),800px);min-width:min(300px,91vw);max-height:96svh}
+#closeup .crop{cursor:auto;touch-action:pan-y pinch-zoom}
+#closeup .crop img{max-height:none}
+#closeup .turn{position:static;padding:0 .55rem .7rem;background:none;gap:.21rem}
+#closeup .turn button{color:var(--text);height:44px;font-size:.95rem;font-weight:500}
+#closeup .turn button[aria-pressed=true]{color:var(--ink)}
+#closeup form{padding:.45rem .9rem;font-size:.95rem}
+#closeup form b{font:normal 1.6rem var(--display);color:var(--cream)}
+#closeup #done{height:42px;width:auto}
+#closeup :focus-visible{outline-offset:0}
+#photo{user-select:none}
+.motion{margin:clamp(2.5rem,7vw,5rem) auto 0;width:min(100%,960px);border-top:1px solid var(--hair);padding-top:1.55rem}
+.motion h2{margin:0 auto 1.35rem}
+.motion video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#041221;border-bottom:2px solid var(--gold)}
+.motion p{margin:.8rem auto 0;color:var(--text);font-size:.95rem}
+.detail a{color:var(--aqua);white-space:nowrap}
+#photo img{-webkit-user-drag:none}
+#closeup form{display:flex;align-items:center;justify-content:space-between}
 #closeup a{color:var(--aqua)}#closeup button{position:static;display:block;height:auto;width:auto;font-size:1rem;font-weight:600}
 #closeup::backdrop{background:#010916de}
 @media(max-width:850px){.gallery{grid-template-columns:repeat(6,minmax(0,1fr))}article{grid-column:span 2}article:nth-child(4){grid-column:2/span 2}}
@@ -38,48 +54,104 @@ main>a{display:inline-block;margin-top:2.3rem;color:var(--gold);font-weight:600}
 <nav class="shell"><a class="brand" href="./"><img src="crest.svg" alt="">Tideglass</a><a href="./#heroes">Meet the crew ↗</a></nav>
 <main class="shell">
 <h1>Hero portraits</h1>
-<p class="detail">Turn all five together or tap a face to see it up close.</p>
+<p class="detail">Turn the crew together. Tap a face for a closer look and swipe to turn. <a href="#motion">See them move ↓</a></p>
 <div class="turn" role="group" aria-label="Camera angle">
 <button data-index="4" aria-pressed="false">−90°</button><button data-index="2" aria-pressed="false">−45°</button><button data-index="0" aria-pressed="true">Front</button><button data-index="1" aria-pressed="false">45°</button><button data-index="3" aria-pressed="false">90°</button>
 </div>
 <div class="gallery front">
-<article style="--accent:#6af5de"><a href="media/portrait-aria.png?v=3" class="crop" aria-label="Enlarge Aria"><img src="media/portrait-aria.png?v=3" alt=""><img class="full" src="media/face-aria.webp" alt="Aria"></a><h2>Aria</h2><p>Tide lancer</p></article>
-<article style="--accent:#ff889c"><a href="media/portrait-vespa.png?v=3" class="crop" aria-label="Enlarge Vespa"><img src="media/portrait-vespa.png?v=3" alt=""><img class="full" src="media/face-vespa.webp" alt="Vespa"></a><h2>Vespa</h2><p>Crimson dancer</p></article>
-<article style="--accent:#cfb9ff"><a href="media/portrait-lyra.png?v=3" class="crop" aria-label="Enlarge Lyra"><img src="media/portrait-lyra.png?v=3" alt=""><img class="full" src="media/face-lyra.webp" alt="Lyra"></a><h2>Lyra</h2><p>Moon archer</p></article>
-<article style="--accent:#f4cd7f"><a href="media/portrait-kaia.png?v=3" class="crop" aria-label="Enlarge Kaia"><img src="media/portrait-kaia.png?v=3" alt=""><img class="full" src="media/face-kaia.webp" alt="Kaia"></a><h2>Kaia</h2><p>Sun breaker</p></article>
-<article style="--accent:#f6a6ea"><a href="media/portrait-nyx.png?v=3" class="crop" aria-label="Enlarge Nyx"><img src="media/portrait-nyx.png?v=3" alt=""><img class="full" src="media/face-nyx.webp" alt="Nyx"></a><h2>Nyx</h2><p>Storm witch</p></article>
+<article style="--accent:#6af5de"><a href="media/portrait-aria.webp?v=6" class="crop" aria-label="Enlarge Aria"><img src="media/portrait-aria.webp?v=6" alt=""><img class="full" src="media/face-aria.webp?v=6" alt="Aria"></a><h2>Aria</h2><p>Tide lancer</p></article>
+<article style="--accent:#ff889c"><a href="media/portrait-vespa.webp?v=6" class="crop" aria-label="Enlarge Vespa"><img src="media/portrait-vespa.webp?v=6" alt=""><img class="full" src="media/face-vespa.webp?v=6" alt="Vespa"></a><h2>Vespa</h2><p>Crimson dancer</p></article>
+<article style="--accent:#cfb9ff"><a href="media/portrait-lyra.webp?v=6" class="crop" aria-label="Enlarge Lyra"><img src="media/portrait-lyra.webp?v=6" alt=""><img class="full" src="media/face-lyra.webp?v=6" alt="Lyra"></a><h2>Lyra</h2><p>Moon archer</p></article>
+<article style="--accent:#f4cd7f"><a href="media/portrait-kaia.webp?v=6" class="crop" aria-label="Enlarge Kaia"><img src="media/portrait-kaia.webp?v=6" alt=""><img class="full" src="media/face-kaia.webp?v=6" alt="Kaia"></a><h2>Kaia</h2><p>Sun breaker</p></article>
+<article style="--accent:#f6a6ea"><a href="media/portrait-nyx.webp?v=6" class="crop" aria-label="Enlarge Nyx"><img src="media/portrait-nyx.webp?v=6" alt=""><img class="full" src="media/face-nyx.webp?v=6" alt="Nyx"></a><h2>Nyx</h2><p>Storm witch</p></article>
 </div>
+<section id="motion" class="motion" aria-labelledby="motionHeading">
+<h2 id="motionHeading">Nyx &amp; Kaia in Lantern Fen</h2>
+<video controls loop playsinline muted preload="none" poster="media/glance.webp?v=6" width="1280" height="720" aria-label="Silent close-up of Nyx and Kaia turning toward one another in Lantern Fen" src="media/glance.mp4?v=6"></video>
+<p>A closer look at the two heroes in motion, captured in the game engine.</p>
+</section>
 <a href="./#heroes">See their weapons and abilities →</a>
 </main>
 <dialog id="closeup">
 <div id="photo"></div>
-<form method="dialog"><a id="original">Full size ↗</a><button>Close　×</button></form>
+<form method="dialog"><b id="label"></b><a id="original">Full size ↗</a><button id="done" autofocus>Close　×</button></form>
 </dialog>
 <script>
-const gallery=document.querySelector('.gallery'), buttons=document.querySelectorAll('.turn button')
-for (const b of buttons) b.addEventListener('click',()=>{
- for(const other of buttons)other.setAttribute('aria-pressed',String(other===b))
- gallery.style.setProperty('--angle',b.dataset.index)
- gallery.classList.toggle('front',b.dataset.index==='0')
-})
-const dialog=document.getElementById('closeup'),photo=document.getElementById('photo')
-for(const a of gallery.querySelectorAll('.crop'))a.addEventListener('click',e=>{
- if(e.metaKey||e.ctrlKey||e.shiftKey)return
+const gallery=document.querySelector('.gallery')
+const angles=document.querySelector('.turn')
+const dialog=document.getElementById('closeup')
+const photo=document.getElementById('photo')
+const caption=document.getElementById('label')
+const cards=[...gallery.querySelectorAll('article')]
+const heroName=card=>card.querySelector('h2').textContent
+const query=new URLSearchParams(location.search)
+if(query.has('duo')){
+ for(const index of [3,4])gallery.prepend(cards[index])
+}
+dialog.append(angles.cloneNode(true))
+const buttons=[...document.querySelectorAll('.turn button')]
+const order=[4,2,0,1,3]
+let angle=0
+let active
+function display(){
+ const name=heroName(active)
+ photo.style.setProperty('--angle',angle)
+ photo.classList.toggle('front',angle===0)
+ const box=active.querySelector('a').cloneNode(true)
+ const wrapper=document.createElement('div')
+ wrapper.className='crop'
+ wrapper.style.setProperty('--accent',active.style.getPropertyValue('--accent'))
+ wrapper.append(...box.children)
+ wrapper.querySelector('img').alt=name
+ photo.replaceChildren(wrapper)
+ caption.textContent=name
+ document.getElementById('original').href=active.querySelector(angle===0?'.full':'img').src
+ dialog.setAttribute('aria-label',name+' · '+angles.querySelector('[data-index="'+angle+'"]').textContent)
+}
+function turn(value){
+ angle=Number(value)
+ for(const b of buttons)b.setAttribute('aria-pressed',String(Number(b.dataset.index)===angle))
+ gallery.style.setProperty('--angle',angle)
+ gallery.classList.toggle('front',angle===0)
+ if(dialog.open)display()
+}
+for(const b of buttons)b.addEventListener('click',()=>turn(b.dataset.index))
+function enlarge(card){
+ active=card
+ display()
+ document.querySelector('.motion video').pause()
+ if(!dialog.open)dialog.showModal()
+}
+for(const card of cards)card.querySelector('a').addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
  e.preventDefault()
- const box=document.createElement('div')
- box.className='crop'
- box.style.setProperty('--accent',a.parentElement.style.getPropertyValue('--accent'))
- const front=gallery.classList.contains('front')
- photo.classList.toggle('front',front)
- photo.style.setProperty('--angle',gallery.style.getPropertyValue('--angle')||0)
- const image=a.querySelector(front?'.full':'img').cloneNode()
- image.alt=a.parentElement.querySelector('h2').textContent
- document.getElementById('original').href=front?image.src:a.href
- box.append(image)
- photo.replaceChildren(box)
- dialog.setAttribute('aria-label',image.alt)
- dialog.showModal()
+ enlarge(card)
+})
+function nudge(step){turn(order[(order.indexOf(angle)+step+5)%5])}
+let origin
+photo.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary)return
+ origin=[e.clientX,e.clientY]
+ photo.setPointerCapture(e.pointerId)
+})
+photo.addEventListener('pointercancel',()=>origin=null)
+photo.addEventListener('pointerup',e=>{
+ if(!origin||!e.isPrimary)return
+ const dx=e.clientX-origin[0],dy=e.clientY-origin[1]
+ if(Math.abs(dx)>Math.max(30,Math.abs(dy)))nudge(dx>0?1:-1)
+ origin=null
+})
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault()
+  nudge(e.key==='ArrowRight'?1:-1)
+ }
 })
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
+const chosen=cards.find(card=>heroName(card).toLowerCase()===location.hash.slice(1))
+if(chosen)enlarge(chosen)
+const motion=document.querySelector('.motion video')
+document.querySelector('.detail a').addEventListener('click',()=>motion.play().catch(()=>{}))
 </script>
 </body></html>
