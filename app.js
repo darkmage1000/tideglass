@@ -93,22 +93,22 @@ function showMoves(hero){
 }
 selector('roster',heroes,([name,role,text,move,action,ultimate,finish,time,color],index)=>{
  $('heroes').style.setProperty('--accent',color)
- $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp?v=8'
+ $('heroImage').src='media/hero-'+name.toLowerCase()+'.webp?v=9'
  $('heroImage').alt=name+' · '+role
  $('heroName').textContent=name
  $('heroRole').textContent=role
  const portrait=$('portrait')
  portrait.hidden=false
- portrait.href='portraits.html?v=8#'+name.toLowerCase()
+ portrait.href='portraits.html?v=9#'+name.toLowerCase()
  portrait.textContent='See '+name+' up close ↗'
  $('heroText').textContent=text
  showMoves(index)
  $('heroClip').dataset.movie=time
- $('heroClip').href='media/playtest.mp4?v=8#t='+time
+ $('heroClip').href='media/playtest.mp4?v=9#t='+time
  $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
 })
 selector('atlas',maps,([name,text,alt],i)=>{
- $('mapImage').src='media/map-'+(i+1)+'.webp?v=8'
+ $('mapImage').src='media/map-'+(i+1)+'.webp?v=9'
  $('mapImage').alt=alt
  $('mapPosition').textContent=String(i+1).padStart(2,'0')+' / 12'
  $('mapExpand').dataset.photo='map-'+(i+1)
@@ -150,7 +150,7 @@ function openCast(hero,i,alternate){
  $('swapCast').hidden=!form
  $('swapCast').textContent=form?'Play '+(upgraded?name:form):''
  castFilm.pause()
- castFilm.src='media/cast-'+slug(which)+'-'+slot+'.mp4?v=8'
+ castFilm.src='media/cast-'+slug(which)+'-'+slot+'.mp4?v=9'
  castFilm.setAttribute('aria-label',which+' performing '+(upgraded?form:name))
  castFilm.playbackRate=$('castSlow').getAttribute('aria-pressed')==='true' ? .5 : 1
  castFilm.loop=!window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -188,7 +188,7 @@ drill.addEventListener('close',()=>{
 })
 drill.addEventListener('click',e=>{if(e.target===drill)drill.close()})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=8#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=9#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -210,7 +210,7 @@ function show(text,movie){
  modal.showModal()
 }
 document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{
- image.src='media/'+b.dataset.photo+'.webp?v=8'
+ image.src='media/'+b.dataset.photo+'.webp?v=9'
  image.alt=b.dataset.caption
  show(image.alt,false)
 }))
@@ -299,8 +299,8 @@ selector('wardrobes',clothes,([hero,name,description,color])=>{
  spin.pause()
  wanted=null
  const stem='ascend-'+hero.toLowerCase()
- turnURL='media/'+stem+'.mp4?v=8'
- spin.poster='media/'+stem+'.webp?v=8'
+ turnURL='media/'+stem+'.mp4?v=9'
+ spin.poster='media/'+stem+'.webp?v=9'
  spin.setAttribute('aria-label',hero+' wearing '+name)
  spin.removeAttribute('src')
  spin.preload='none'
