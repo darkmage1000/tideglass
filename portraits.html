@@ -3,46 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kaia &amp; Nyx · Tideglass</title>
+<title>Hero portraits · Tideglass</title>
 <meta name="theme-color" content="#061523">
-<meta name="description" content="Turn Kaia and Nyx through five camera angles from the Wild Tides playtest.">
+<meta name="description" content="See all five starting heroes of Tideglass in five views rendered from their playable models.">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <style>
-main{max-width:950px;padding:clamp(2rem,5vw,4.5rem) 0 3.5rem;text-align:center;margin:auto}
-.brand{gap:.6rem}.brand img{width:30px}nav{height:4.6rem}nav>a:last-child{color:var(--aqua);font-size:.95rem}
-h1{font:normal clamp(2.4rem,5vw,4rem)/1.12 var(--display);letter-spacing:-.05em;margin:0 0 .55em}
-h2{font-size:clamp(1.8rem,3.6vw,2.65rem);margin:.48em 0 .2em}
-.duet{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.56rem,2vw,2rem);--angle:0}
-article a{display:block;aspect-ratio:8/9;overflow:hidden;border-bottom:2px solid var(--accent);background:#12284d}
-article img{width:500%;height:100%;transform:translateX(calc(-20% * var(--angle)));object-fit:fill}
-article p{font-size:clamp(.68rem,1.5vw,.91rem);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.turn{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:1.8rem 0 .8rem}
-.turn button{width:clamp(51px,12vw,90px);height:48px;display:grid;place-items:center;font-size:1rem;border-bottom:2px solid var(--hair);color:var(--text);background:#0c2133}
+main{padding:clamp(1.5rem,4.5vw,4rem) 0 3.5rem;text-align:center;margin:auto}
+.brand{gap:.6rem}.brand img{width:30px}nav{height:4.4rem}nav>a:last-child{color:var(--aqua);font-size:.94rem}
+h1{font:normal clamp(2.2rem,5vw,4rem)/1.12 var(--display);letter-spacing:-.05em}
+h2{font-size:clamp(1.6rem,2.6vw,2.55rem);margin:.32em 0 .13em}
+.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.55rem clamp(.6rem,1.7vw,1.6rem)}
+.crop{display:block;aspect-ratio:8/9;width:100%;overflow:hidden;border-bottom:2px solid var(--accent);background:#12284d;position:relative;cursor:zoom-in}
+.crop img{width:500%;max-width:none;height:100%;transform:translateX(calc(-20% * var(--angle,0)));object-fit:fill}
+.crop img.full{display:none}
+.front .crop img{display:none}
+.front .crop img.full{display:block;width:100%;transform:none}
+article p{font-size:clamp(.67rem,1vw,.85rem);letter-spacing:.085em;text-transform:uppercase;color:var(--accent)}
+.turn{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:center;gap:.48rem;padding:1.15rem 0 1.45rem;background:linear-gradient(var(--ink) 76%,transparent)}
+.turn button{width:clamp(56px,13vw,94px);height:46px;display:grid;place-items:center;font-size:1.02rem;border-bottom:2px solid var(--hair);color:var(--text);background:#0c2133}
 .turn button[aria-pressed=true]{color:var(--ink);background:var(--aqua)}
-.detail{font-size:.96rem;margin:1.2em auto 2.5em;max-width:34rem}main>a{color:var(--gold);font-weight:600}
-@media(max-width:520px){.shell{width:93%}.brand{font-size:1.1rem}.turn{gap:.28em}.turn button{font-size:.9rem}.detail{font-size:.9rem;max-width:21rem}}
+.detail{font-size:1rem;margin:1em auto .2rem;max-width:34rem}
+main>a{display:inline-block;margin-top:2.3rem;color:var(--gold);font-weight:600}
+#closeup{width:min(92vw,67vh,780px);border:1px solid var(--hair);background:var(--ink);color:var(--cream);margin:auto;padding:0}
+#closeup .crop{cursor:auto}
+#closeup form{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem}
+#closeup a{color:var(--aqua)}#closeup button{position:static;display:block;height:auto;width:auto;font-size:1rem;font-weight:600}
+#closeup::backdrop{background:#010916de}
+@media(max-width:850px){.gallery{grid-template-columns:repeat(6,minmax(0,1fr))}article{grid-column:span 2}article:nth-child(4){grid-column:2/span 2}}
+@media(max-width:575px){.shell{width:93%}.brand{font-size:1.1rem}nav{height:3.65rem}.turn{gap:.28em;padding:.85rem 0 1rem}.turn button{font-size:.9rem;height:42px}.detail{font-size:.88rem;margin-top:.5rem}.gallery{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:1.1rem}article:nth-child(4){grid-column:span 2}article:last-child{grid-column:2/span 2}}
 </style>
 </head>
 <body>
-<nav class="shell"><a class="brand" href="./"><img src="crest.svg" alt="">Tideglass</a><a href="./#heroes">All heroes ↗</a></nav>
+<nav class="shell"><a class="brand" href="./"><img src="crest.svg" alt="">Tideglass</a><a href="./#heroes">Meet the crew ↗</a></nav>
 <main class="shell">
-<p class="kicker">Wild Tides</p><h1>Hero portraits</h1>
-<div class="duet">
-<article style="--accent:#f4cd7f"><a href="media/portrait-kaia.png?v=2"><img alt="Kaia in five views" src="media/portrait-kaia.png?v=2"></a><h2>Kaia</h2><p>Sun breaker</p></article>
-<article style="--accent:#f6a6ea"><a href="media/portrait-nyx.png?v=2"><img alt="Nyx in five views" src="media/portrait-nyx.png?v=2"></a><h2>Nyx</h2><p>Storm witch</p></article>
-</div>
+<h1>Hero portraits</h1>
+<p class="detail">Turn all five together or tap a face to see it up close.</p>
 <div class="turn" role="group" aria-label="Camera angle">
 <button data-index="4" aria-pressed="false">−90°</button><button data-index="2" aria-pressed="false">−45°</button><button data-index="0" aria-pressed="true">Front</button><button data-index="1" aria-pressed="false">45°</button><button data-index="3" aria-pressed="false">90°</button>
 </div>
-<p class="detail">Choose an angle to turn both heroes. Tap a portrait for all five views at full size.</p>
-<a href="./#heroes">Meet the rest of the crew →</a>
+<div class="gallery front">
+<article style="--accent:#6af5de"><a href="media/portrait-aria.png?v=3" class="crop" aria-label="Enlarge Aria"><img src="media/portrait-aria.png?v=3" alt=""><img class="full" src="media/face-aria.webp" alt="Aria"></a><h2>Aria</h2><p>Tide lancer</p></article>
+<article style="--accent:#ff889c"><a href="media/portrait-vespa.png?v=3" class="crop" aria-label="Enlarge Vespa"><img src="media/portrait-vespa.png?v=3" alt=""><img class="full" src="media/face-vespa.webp" alt="Vespa"></a><h2>Vespa</h2><p>Crimson dancer</p></article>
+<article style="--accent:#cfb9ff"><a href="media/portrait-lyra.png?v=3" class="crop" aria-label="Enlarge Lyra"><img src="media/portrait-lyra.png?v=3" alt=""><img class="full" src="media/face-lyra.webp" alt="Lyra"></a><h2>Lyra</h2><p>Moon archer</p></article>
+<article style="--accent:#f4cd7f"><a href="media/portrait-kaia.png?v=3" class="crop" aria-label="Enlarge Kaia"><img src="media/portrait-kaia.png?v=3" alt=""><img class="full" src="media/face-kaia.webp" alt="Kaia"></a><h2>Kaia</h2><p>Sun breaker</p></article>
+<article style="--accent:#f6a6ea"><a href="media/portrait-nyx.png?v=3" class="crop" aria-label="Enlarge Nyx"><img src="media/portrait-nyx.png?v=3" alt=""><img class="full" src="media/face-nyx.webp" alt="Nyx"></a><h2>Nyx</h2><p>Storm witch</p></article>
+</div>
+<a href="./#heroes">See their weapons and abilities →</a>
 </main>
+<dialog id="closeup">
+<div id="photo"></div>
+<form method="dialog"><a id="original">Full size ↗</a><button>Close　×</button></form>
+</dialog>
 <script>
-const turn=document.querySelector('.duet'), buttons=document.querySelectorAll('.turn button')
+const gallery=document.querySelector('.gallery'), buttons=document.querySelectorAll('.turn button')
 for (const b of buttons) b.addEventListener('click',()=>{
  for(const other of buttons)other.setAttribute('aria-pressed',String(other===b))
- turn.style.setProperty('--angle',b.dataset.index)
+ gallery.style.setProperty('--angle',b.dataset.index)
+ gallery.classList.toggle('front',b.dataset.index==='0')
 })
+const dialog=document.getElementById('closeup'),photo=document.getElementById('photo')
+for(const a of gallery.querySelectorAll('.crop'))a.addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey)return
+ e.preventDefault()
+ const box=document.createElement('div')
+ box.className='crop'
+ box.style.setProperty('--accent',a.parentElement.style.getPropertyValue('--accent'))
+ const front=gallery.classList.contains('front')
+ photo.classList.toggle('front',front)
+ photo.style.setProperty('--angle',gallery.style.getPropertyValue('--angle')||0)
+ const image=a.querySelector(front?'.full':'img').cloneNode()
+ image.alt=a.parentElement.querySelector('h2').textContent
+ document.getElementById('original').href=front?image.src:a.href
+ box.append(image)
+ photo.replaceChildren(box)
+ dialog.setAttribute('aria-label',image.alt)
+ dialog.showModal()
+})
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()})
 </script>
 </body></html>
