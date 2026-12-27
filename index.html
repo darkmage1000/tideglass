@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass · Wild Tides | Windows playtest</title>
+<meta name="description" content="Choose your hero and fight through six worlds in Tideglass, a third-person action roguelite for one to four players. Watch gameplay and download the Windows playtest.">
+<meta name="theme-color" content="#071a2a">
+<meta property="og:title" content="Tideglass · Wild Tides">
+<meta property="og:description" content="Take on a horde solo or bring three friends. The Windows playtest is open.">
+<meta property="og:image" content="https://raw.githubusercontent.com/darkmage1000/tideglass/main/media/social.jpg">
+<link rel="icon" href="crest.svg" type="image/svg+xml">
+<link rel="preload" href="media/aria.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="symbols"><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M2 5l8-1v7H2zm10-1.3L22 2v9H12zM2 13h8v7l-8-1zm10 0h10v9l-10-1.7z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z" fill="currentColor"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><nav class="shell" aria-label="Main">
+<a href="#top" class="brand"><img src="crest.svg" width="43" height="50" alt="">Tideglass</a>
+<button id="menu" aria-controls="navlinks" aria-expanded="false">Menu</button>
+<div id="navlinks"><a href="#heroes">Heroes</a><a href="#worlds">Worlds</a><a href="#enemies">Enemies</a><a href="#crew">Co-op</a></div>
+<a class="small-cta" href="#play">Playtest</a>
+</nav></header>
+<main id="main">
+<section id="intro" aria-labelledby="game">
+<img class="sky" src="media/aria.webp" alt="Aria draws her spear in front of the frost wyrm Nivara." width="2304" height="1296" fetchpriority="high">
+<div class="shell masthead">
+<div class="mast-copy">
+<p class="kicker"><i></i> Windows playtest</p>
+<h1 id="game">Tideglass<span>Wild Tides</span></h1>
+<p class="lead">Carve through the horde. Spend your gold on relics. Every third gate, decide whether to sail home or risk it all for another world.</p>
+<div class="actions">
+<a class="cta" href="https://github.com/darkmage1000/tideglass/releases"><svg aria-hidden="true"><use href="#windows"/></svg>Windows playtest coming soon</a>
+<a class="watch" data-movie="0" href="media/playtest.mp4"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>Watch gameplay</a>
+</div>
+<p class="caption">Action roguelite <b>◆</b> Solo or online co-op for up to four</p>
+</div>
+</div>
+</section>
+<section class="chapter heroes shell" id="heroes">
+<div class="introline"><div><p class="kicker">The crew</p><h2>Pick your hero</h2></div><p>Five ways to start a run. One more challenger awaits on the far side of Vesper Caldera.</p></div>
+<div id="roster" class="selector" aria-label="Select a hero"></div>
+<div class="profile">
+<figure><img id="heroImage" src="media/hero-aria.webp" alt="Aria holding her luminous spear" width="1100" height="1146" loading="lazy"></figure>
+<div class="sheet" aria-live="polite">
+<p class="kicker" id="heroRole">Tide lancer</p>
+<h3 id="heroName">Aria</h3><p id="heroText">Sweep through a crowd with a spear, drag stragglers into a whirlpool and dive back into the fight.</p>
+<dl id="heroMoves"></dl>
+<a class="text-action" id="heroClip" href="media/playtest.mp4" data-movie="2.56"><svg aria-hidden="true"><use href="#play"/></svg><span>Watch Aria fight</span></a>
+</div></div>
+<div class="unlocks"><p>Beat guardians to earn new outfits and weapon skins for each hero. Press O at hero selection to mix them in the wardrobe and take your look online.</p><button class="text-action" data-photo="lineup" data-caption="Lyra, Vespa, Aria, Nyx and Kaia">View the full lineup</button></div>
+<button class="celestial" data-photo="celestial" data-caption="Celestial regalia · Kaia, Nyx, Aria, Vespa and Lyra"><img src="media/celestial.webp" alt="Enlarge the five heroes in their earned celestial outfits and weapon skins" width="2150" height="900" loading="lazy"><span>Celestial regalia　＋</span></button>
+</section>
+<section class="worlds" id="worlds" aria-labelledby="mapTitle">
+<img id="mapImage" src="media/map-1.webp" width="1440" height="810" alt="Windmills and orchards in Bellwind Vale" loading="lazy">
+<div class="shell world-copy"><p class="kicker">Explore six worlds</p>
+<div aria-live="polite"><h2 id="mapTitle">Bellwind Vale</h2>
+<p id="mapText">Pull the pack through the orchard and cross the mill stream for a burst of stamina.</p></div>
+<div class="selector world-tabs" id="atlas" aria-label="Choose a world"></div></div>
+</section>
+<section class="chapter shell" id="enemies">
+<div class="introline"><div><p class="kicker">Field guide</p><h2>Read the attack</h2></div><p>Learn the tells. A well-timed jump can beat a ground slam, and a dash can silence a cannon.</p></div>
+<div class="foes">
+<article><button data-photo="rampart" data-caption="Ivory Rampart"><img src="media/rampart.webp" width="1080" height="608" loading="lazy" alt="Inspect an Ivory Rampart"></button><h3>Ivory Rampart</h3><p>Flank the shield or wait for the shell to split. Hit the exposed heart and jump as the legs come down.</p></article>
+<article><button data-photo="mortar" data-caption="Tide Mortar"><img src="media/mortar.webp" width="1080" height="608" loading="lazy" alt="Inspect a Tide Mortar"></button><h3>Tide Mortar</h3><p>The cannon aims ahead of you. Change direction as the shot leaves the barrel, or dash through the beast while it charges.</p></article>
+<article><button data-photo="seer" data-caption="Blink Seer"><img src="media/seer.webp" width="1080" height="608" loading="lazy" alt="Inspect a Blink Seer"></button><h3>Blink Seer</h3><p>Watch for the violet ring. The Seer can vanish from the end of your spear and fire from a new angle.</p></article>
+</div>
+<div class="boss-band">
+<button data-photo="nivara" data-caption="Nivara, the frost wyrm"><img src="media/nivara.webp" width="1400" height="788" alt="Enlarge the frost wyrm encounter" loading="lazy"></button>
+<div><p class="kicker">Beyond the third gate</p><h3>When time stops</h3><p>Break the pylons that shield the guardian. When the clocks rise, get behind one and stay in the turquoise light until the flash. Anyone caught outside takes the hit.</p>
+<button class="text-action" data-photo="cover" data-caption="The turquoise wedge behind a clock shelters you during Time Fracture.">See where to take cover</button></div>
+</div></section>
+<section class="coop" id="crew"><div class="shell chapter">
+<div class="introline"><div><p class="kicker">Online co-op · Playtest</p><h2>Set the house rules</h2></div><p>Start with four relics and a charged ultimate. Double the gold. Or dare your friends to take on faster enemies without healing flasks.</p></div>
+<div class="team-guide">
+<button data-photo="lobby" data-caption="The host can mix six house rules before the run." class="room"><img src="media/lobby.webp" width="1600" height="900" loading="lazy" alt="Enlarge the multiplayer lobby and house rules"></button>
+<div><h3>Bring up to three friends</h3>
+<p>Everyone chooses a hero on the same version of the game. The host presses <kbd>H</kbd>, sets the rules and presses <kbd>C</kbd> to copy the invite.</p>
+<p>Send it privately. Friends copy the entire invite and press <kbd>J</kbd> at hero selection. The host presses <kbd>Enter</kbd> when everyone is in.</p>
+<p>Share relics or keep them for the buyer. Gold and kills always belong to the crew.</p></div>
+</div></div></section>
+<section id="play"><div class="shell">
+<img src="crest.svg" width="58" height="67" alt="">
+<p class="kicker">Windows PC · Playtest 0.1.0</p>
+<h2>Ready to set sail?</h2>
+<p>Extract the entire ZIP and open <strong>Tideglass.exe</strong>. Keep the Network folder beside the game if you plan to host.</p>
+<a class="cta" href="https://github.com/darkmage1000/tideglass/releases"><svg aria-hidden="true"><use href="#windows"/></svg>Windows playtest coming soon</a>
+<p class="fine">Windows x64 &nbsp; · &nbsp; ZIP, about 510 MB &nbsp; · &nbsp; Keyboard and mouse</p>
+<div class="faq">
+<details><summary>How do I play?</summary><p>Move with WASD, sprint with Shift and aim with the mouse. Hold left click to attack. Roll with Space, jump with C and dash with Q. Use E and 1–3 for skills. Press T to see what your hero can do.</p><p>Press F to open a chest or travel after clearing a map. Every third gate gives you a choice. Press G and then Enter to claim a victory or F to keep going.</p></details>
+<details><summary>What happens to my save?</summary><p>Solo runs save on your PC. Press Esc and choose Save &amp; quit to return later. Online rooms end when the host leaves. Earned outfits, weapon skins and journal rewards carry over between runs.</p></details>
+<details><summary>What should I know about the playtest?</summary><p>This is an unsigned Windows build in development. Solo works offline. Online play uses temporary Cloudflare Quick Tunnels and can take a minute to connect. Keep invitations private and only play with people you trust.</p><a href="https://github.com/darkmage1000/tideglass/releases">Releases</a></details>
+</div>
+</div></section>
+</main>
+<footer><div class="shell"><a class="brand" href="#top"><img src="crest.svg" width="32" height="38" alt="">Tideglass</a><a href="https://github.com/darkmage1000/tideglass/issues">Report a bug</a><a href="https://github.com/darkmage1000/tideglass/releases">All releases</a></div></footer>
+<dialog id="viewer"><form method="dialog"><button aria-label="Close">×</button></form><video controls playsinline preload="none" poster="media/spin.webp" src="media/playtest.mp4" hidden><track kind="captions" srclang="en" label="English" src="media/action.vtt"></video><img id="expanded" alt="" hidden><p></p></dialog>
+</body></html>
