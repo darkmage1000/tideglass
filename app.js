@@ -8,11 +8,11 @@ const heroes=[["Aria","Tide lancer","Drive through the pack with Thread the Need
 ["Aurel","Fallen sun","Throw Firewheel through the pack and tear up the ground with Earthsplitter. Living Inferno turns every third swing into a fiery ground strike.","+4 damage","Living Inferno adds four damage to sword strikes for ten seconds.","#ffac7c","0:07"]]
 const maps=[
  ['Bellwind Vale','Pull the pack through the orchard and cross the mill stream for a burst of stamina.','Windmills and orchards in Bellwind Vale'],
- ['The Glasswild','Sprint across the frozen river to outrun the pack. Use your new air jump to turn back on the hunters.','An aurora over a frozen valley'],
+ ['The Glasswild','Sprint across the frozen river to outrun the pack. Use an air jump to turn back on the hunters.','An aurora over a frozen valley'],
  ['Vesper Caldera','Jump from a river of lava to ride the updraft. Follow the brass rings toward your first chance to sail home.','An eclipsed sun over volcanic terraces'],
  ['Lantern Fen','Follow the boardwalk under the willows, or step into the water to recharge your spells faster.','Lanterns above lily pads and flooded paths'],
  ['Cinder Hollow','Cut through a foundry carved into the volcano. Crossing magma recharges your dash five times as fast.','The glowing hearth and tunnels of Cinder Hollow'],
- ['Sidereal Ark','Leave gravity behind. Chain three jumps over the broken arches and glide down on the last guardian.','An orbital city beneath a ringed planet'],
+ ['Sidereal Ark','Leave gravity behind. Glide across broken arches under the rings of a giant planet.','An orbital city beneath a ringed planet'],
  ['Saltwake Harbor','Catch a breaking wave with a dodge and surf the last stretch of beach.','A full-rigged sailing ship in a turquoise harbor'],
  ['Mirage Bazaar','Spring from a golden current and steer over the roofs of the market.','Sunlit domes, colorful awnings and a river of gold'],
  ['Tempest Court','Run through thunderwater for a 50% damage boost. Turn and hit the pack while the charge lasts.','A moonlit palace and blossom trees above a pool of thunderwater'],
@@ -71,10 +71,10 @@ selector('roster',heroes,([name,role,description,gain,detail,color,duration])=>{
  $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
 })
 selector('atlas',maps,([name,text,alt],i)=>{
- $('mapImage').src='media/map-'+(i+1)+'.webp?v=022'
+ $('mapImage').src=films+'map-'+(i+1)+'.webp'
  $('mapImage').alt=alt
  $('mapPosition').textContent=String(i+1).padStart(2,'0')+' / 12'
- $('mapExpand').dataset.photo='map-'+(i+1)
+ $('mapExpand').dataset.photo='field313/map-'+(i+1)
  $('mapExpand').dataset.caption=name+' · '+text
  $('mapExpand').setAttribute('aria-label','Enlarge '+name)
  $('mapTitle').textContent=name
@@ -96,7 +96,7 @@ $('worlds').addEventListener('touchend',e=>{
 },{passive:true})
 $('worlds').addEventListener('touchcancel',()=>{startPoint=null})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=0313film#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=0313gallery#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -118,7 +118,7 @@ function show(text,movie){
  modal.showModal()
 }
 document.querySelectorAll('[data-photo]').forEach(b=>b.addEventListener('click',()=>{
- image.src='media/'+b.dataset.photo+'.webp?v=022'
+ image.src='media/'+b.dataset.photo+(b.dataset.photo.startsWith('field313/')?'.webp':'.webp?v=022')
  image.alt=b.dataset.caption
  show(image.alt,false)
 }))
