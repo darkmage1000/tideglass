@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tideglass · Wild Tides | Waygate · Windows playtest v0.2.2</title>
-<meta name="description" content="Charge the waygate and face a guardian in Tideglass, a third-person action roguelite for one to four players. Download the Windows playtest v0.2.2.">
+<title>Tideglass · Wild Tides | Rising Pressure · Windows playtest v0.3.8</title>
+<meta name="description" content="Charge the waygate and face a guardian in Tideglass, a third-person action roguelite for one to four players. Download the Windows playtest v0.3.8.">
 <meta name="theme-color" content="#071a2a">
-<meta property="og:title" content="Tideglass · Wild Tides | Waygate">
+<meta property="og:title" content="Tideglass · Wild Tides | Rising Pressure">
 <meta property="og:description" content="Take on a horde solo or bring three friends. The Windows playtest is open.">
 <meta property="og:image" content="https://raw.githubusercontent.com/darkmage1000/tideglass/main/media/social.jpg">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <link rel="preload" href="media/aria.webp?v=022" as="image">
 <link rel="stylesheet" href="style.css?v=022">
-<script src="app.js?v=022" defer></script>
+<script src="app.js?v=038" defer></script>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" class="symbols"><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -31,11 +31,11 @@
 <img class="sky" src="media/aria.webp?v=022" alt="Aria draws her spear in front of the frost wyrm Nivara." width="2304" height="1296" fetchpriority="high">
 <div class="shell masthead">
 <div class="mast-copy">
-<p class="kicker"><i></i> Windows playtest · v0.2.2 · Waygate</p>
+<p class="kicker"><i></i> Main game · Windows v0.3.8</p>
 <h1 id="game">Tideglass<span>Wild Tides</span></h1>
-<p class="lead">Cut through the horde to charge the waygate. Call out its guardian, claim your passage and decide how far to push your luck.</p>
+<p class="lead">Hunt across 12 islands, charge the waygate and call out its guardian. Stay for one more chest and the horde gets faster.</p>
 <div class="actions">
-<a class="cta" href="https://github.com/darkmage1000/tideglass/releases/latest/download/Tideglass-Wild-Tides-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
+<a class="cta" href="https://github.com/darkmage1000/tideglass/releases/download/v0.3.8/Tideglass-Wild-Tides-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
 <a class="watch" data-movie="0" href="media/playtest.mp4?v=022"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span>Watch the trailer</a>
 </div>
 <p class="caption">Action roguelite <b>◆</b> Solo or online co-op for up to four</p>
@@ -43,14 +43,14 @@
 </div>
 </section>
 <section class="shell chapter" id="waygate" aria-labelledby="gate-title">
-<div class="introline"><div><p class="kicker">New in Waygate</p><h2 id="gate-title">Call the guardian</h2></div><p>Reinforcements arrive faster as the pressure rises. Hunt for one more relic or head straight for the gold beacon.</p></div>
+<div class="introline"><div><p class="kicker">New in Rising Pressure</p><h2 id="gate-title">Call the guardian</h2></div><p>The islands have grown by 45%. After five minutes on an island, enemies move 35% faster. At seven, their hits deal 2.5× damage.</p></div>
 <div class="foes">
 <article><button data-photo="roster" data-caption="Each hero has three local solo saves."><img src="media/roster.webp?v=022" width="1600" height="900" loading="lazy" alt="Aria’s roster with three empty solo slots"></button><h3>Choose a save</h3><p>Pick a hero, cycle through three solo slots with <kbd>Tab</kbd> and press <kbd>Enter</kbd>. Try a different set of skills in an empty slot while keeping your best run.</p></article>
 <article><button data-photo="waygate-fight" data-caption="Lyra draws Star lance in Bellwind Vale. Follow the kill counter in the upper left."><img src="media/waygate-fight.webp?v=022" width="1280" height="720" loading="lazy" alt="Lyra aims a winged lance through the pack beneath the gate counter"></button><h3>Charge the gate</h3><p>Solo targets start at 16 kills in Bellwind Vale, 22 in the Glasswild and 28 in Vesper Caldera. In co-op, everyone contributes to a larger shared target.</p></article>
 <article><button data-photo="waygate" data-caption="The turquoise star marks an open waygate."><img src="media/waygate.webp?v=022" width="1600" height="900" loading="lazy" alt="Vespa follows the open waygate marker on the minimap"></button><h3>Open the passage</h3><p>Follow the gold star and press <kbd>F</kbd> at the gate to summon its guardian. Defeat it to stop new waves. Once the beacon turns turquoise, press <kbd>F</kbd> to travel even if enemies remain.</p></article>
 </div></section>
 <section class="chapter heroes shell" id="heroes">
-<div class="introline"><div><p class="kicker">The crew</p><h2>Pick your hero</h2></div><p>Five ways to start a run. One more challenger awaits on the far side of Vesper Caldera.</p></div>
+<div class="introline"><div><p class="kicker">The crew</p><h2>Pick your hero</h2></div><p>All six heroes are ready from the start, including Aurel and his greatsword. These five clips show an earlier playtest.</p></div>
 <div id="roster" class="selector" aria-label="Select a hero"></div>
 <div class="profile">
 <figure><img id="heroImage" src="media/hero-aria.webp?v=022" alt="Aria holding her luminous spear" width="1100" height="1146" loading="lazy"></figure>
@@ -68,8 +68,8 @@
 </div></div>
 <div class="training">
 <div><p class="kicker">Techniques</p><h3>Choose your three</h3>
-<p>Equip three skills alongside your basic attack and ultimate. Each hero starts with four choices. Get 12 kills with that hero to unlock the fifth. Each of your first three guardian wins on different maps unlocks an alternate form for that hero.</p>
-<p>Press <kbd>L</kbd> or the right trigger at hero selection. Pick a slot, browse moves and press <kbd>Enter</kbd> to equip one. Use <kbd>X</kbd> to switch forms. Changes apply to your next run.</p></div>
+<p>Each hero starts with three skills. Complete their challenges to earn three more, then pick three to bring on your next run. Your basic attack and ultimate are always available.</p>
+<p>Press <kbd>L</kbd> or the right trigger at hero selection. Pick a slot, browse moves and press <kbd>Enter</kbd> to equip one. Check a locked skill to see how to earn it.</p></div>
 <button class="room" data-photo="skills" data-caption="Nyx’s three equipped skills and the guardian seals that unlock alternate forms."><img src="media/skills.webp?v=022" alt="Inspect Nyx’s skill selection with Xbox controls" width="1600" height="900" loading="lazy"></button>
 </div>
 <section id="ascension" aria-label="Ascended outfits">
@@ -91,7 +91,7 @@
 </div>
 <div class="earn"><h4>How to earn it</h4><p>Sail home alive with that hero. Your first chance comes after map three. Open the wardrobe with <kbd>O</kbd> to preview any outfit or pair it with a weapon skin.</p></div>
 </section>
-<div class="unlocks"><p>See the crew with their starting gear or their victory sets.</p><button class="text-action" data-photo="lineup" data-caption="Lyra, Vespa, Aria, Nyx and Kaia">View the full lineup</button></div>
+<div class="unlocks"><p>See the crew with their starting gear or their victory sets.</p><button class="text-action" data-photo="lineup" data-caption="Lyra, Vespa, Aria, Nyx and Kaia">View the five portraits</button></div>
 <button class="celestial" data-photo="celestial" data-caption="Ascension · Kaia, Nyx, Aria, Vespa and Lyra"><img src="media/celestial.webp?v=022" alt="Enlarge the five heroes in their earned Ascended outfits and weapon skins" width="2580" height="1080" loading="lazy"><span>Victory sets　＋</span></button>
 </section>
 <section class="worlds" id="worlds" aria-labelledby="mapTitle">
@@ -130,7 +130,7 @@
 </div>
 <div class="boss-band">
 <button data-photo="nivara" data-caption="Nivara, the frost wyrm"><img src="media/nivara.webp?v=022" width="1400" height="788" alt="Enlarge the frost wyrm encounter" loading="lazy"></button>
-<div><p class="kicker">Beyond the third gate</p><h3>When time stops</h3><p>Break the pylons that shield the guardian. When the clocks rise, get behind one and stay in the turquoise light until the flash. Anyone caught outside takes the hit.</p>
+<div><p class="kicker">Gates 3, 6 and 9</p><h3>When time stops</h3><p>Break Orun’s pylons at gate 3. At gate 6, shelter behind a clock before Aevora freezes time. At gate 9, catch the falling suns before they heal Vorr. The other gates shuffle seven guardians.</p>
 <button class="text-action" data-photo="cover" data-caption="The turquoise wedge behind a clock shelters you during Time Fracture.">See where to take cover</button></div>
 </div></section>
 <section class="coop" id="crew"><div class="shell chapter">
@@ -145,18 +145,19 @@
 </div></div></section>
 <section id="play"><div class="shell">
 <img src="crest.svg" width="58" height="67" alt="">
-<p class="kicker">Windows playtest · v0.2.2 · Waygate</p>
-<h2>Ready to set sail?</h2>
-<p>Extract the entire ZIP and open <strong>Tideglass.exe</strong>. Keep the Network folder beside the game if you plan to host.</p>
-<a class="cta" href="https://github.com/darkmage1000/tideglass/releases/latest/download/Tideglass-Wild-Tides-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
+<p class="kicker">Main game · Windows v0.3.8</p>
+<h2>Play Tideglass</h2>
+<p>Extract the whole ZIP and open <strong>Tideglass.exe</strong>. Keep the Network folder. Everyone in your party needs <strong>v0.3.8</strong>.</p>
+<a class="cta" href="https://github.com/darkmage1000/tideglass/releases/download/v0.3.8/Tideglass-Wild-Tides-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
 <div class="take-link"><button type="button" id="copyPC">Copy the download page link</button><input id="pcAddress" hidden readonly aria-label="Download page link"><span id="copied" role="status"></span></div>
 <p class="fine">Windows x64 &nbsp; · &nbsp; 699 MB ZIP &nbsp; · &nbsp; Controller or keyboard and mouse</p>
 <div class="faq">
-<details><summary>How do I play?</summary><p>Move with WASD, sprint with Shift and aim with the mouse. Hold left click to attack. Space jumps and C rolls. Use right click, E and Q for your three equipped skills. Press 3 to unleash a charged ultimate.</p><p>Press R to heal, Tab to lock a target and T to inspect your skills and relics. F opens a chest, summons a guardian at a gold gate or travels through an open gate. Every third open gate offers a choice. Press G then Enter to sail home with a win, or F to keep going.</p></details>
+<details><summary>How do I join a friend?</summary><p>Choose your heroes. The host presses H, waits for the room, then presses C to copy the invite. Send it privately. Friends copy the whole invite and press J on the hero screen. The host presses Enter once everyone appears.</p></details>
+<details><summary>How do I play?</summary><p>Move with WASD, sprint with Shift and aim with the mouse. Hold left click to attack. Space jumps. Left Ctrl or C rolls. Use right click, E and Q for your three equipped skills. Press R to unleash a charged ultimate.</p><p>Press 1 to heal, Tab to lock a target and T to inspect your skills and relics. F opens a chest, summons a guardian at a gold gate or travels through an open gate. Every third open gate offers a choice. Press G then Enter to sail home with a win, or F to keep going.</p></details>
 <details><summary>Can I play with a controller?</summary><p>Yes. With Xbox controls, use the sticks to move and look. Hold RT to attack. LT, RB and LB fire your three equipped skills. A jumps, B rolls, X interacts and Y uses your ultimate. Press Menu on the roster to change settings.</p><button class="text-action" data-photo="gamepad" data-caption="Adjust stick response, trigger pressure, camera speed and vibration.">See controller settings</button></details>
 <details><summary>Which graphics settings should I use?</summary><p>Open Settings with F1 and choose Graphics. Auto starts at High and adjusts the 3D resolution during fights to aim for 60 FPS. Try Low or Medium on a slower PC. Ultra extends shadows and keeps full hero detail at any distance. Press F2 during play to see frame rate and resolution.</p><button class="text-action" data-photo="graphics" data-caption="Choose a preset or adjust the details individually.">See graphics settings</button></details>
 <details><summary>Where will a run take me?</summary><p>Start in Bellwind Vale, cross the Glasswild and fight through Vesper Caldera. The next three maps come from a changing route. At the sixth gate, press F and then Enter for Infinity. The next six maps complete the set before all 12 shuffle.</p><p>If you die alone or your whole crew falls, the run ends. You keep your heroes, unlocked techniques, cosmetics and podium records.</p></details>
-<details><summary>What happens to my save?</summary><p>Each hero has three solo slots on this PC. An older single save appears in that hero’s first slot and keeps its original skills. Press Esc then C to suspend a run and return to hero selection, or Esc then Ctrl+Q to save and exit.</p><p>Death, victory or retirement clears only that slot. To retire a run, resume it, pause, press X and check the slot before confirming. Unlocks and records are shared across slots. Online rooms end when the host leaves and do not replace solo saves.</p></details>
+<details><summary>What happens to my save?</summary><p>Each hero has three solo slots on this PC. Press Esc then C to suspend a run and return to hero selection, or Esc then Ctrl+Q to save and exit.</p><p>Death, victory or retirement clears only that slot. To retire a run, resume it, pause, press X and check the slot before confirming. Unlocks and records are shared across slots. Online rooms end when the host leaves and do not replace solo saves.</p></details>
 <details><summary>What should I know about the playtest?</summary><p>This is an unsigned Windows build in development. Solo works offline. Online play uses temporary Cloudflare Quick Tunnels and can take a minute to connect. Keep invitations private and only play with people you trust.</p><a href="https://github.com/darkmage1000/tideglass/releases/latest">Release notes and file checksums</a></details>
 </div>
 </div></section>
