@@ -21,7 +21,7 @@ const maps=[
  ['Lantern Fen','Follow the boardwalk under the willows, or step into the water to recharge your spells faster.','Lanterns above lily pads and flooded paths'],
  ['Cinder Hollow','Cut through a foundry carved into the volcano. Crossing magma recharges your dash five times as fast.','The glowing hearth and tunnels of Cinder Hollow'],
  ['Sidereal Ark','Leave gravity behind. Chain three jumps over the broken arches and glide down on the last guardian.','An orbital city beneath a ringed planet'],
- ['Saltwake Harbor','Catch a breaking wave with a dodge and surf the last stretch of beach into Korrak’s claws.','A full-rigged sailing ship in a turquoise harbor'],
+ ['Saltwake Harbor','Catch a breaking wave with a dodge and surf the last stretch of beach.','A full-rigged sailing ship in a turquoise harbor'],
  ['Mirage Bazaar','Spring from a golden current and steer over the roofs of the market.','Sunlit domes, colorful awnings and a river of gold'],
  ['Tempest Court','Run through thunderwater for a 50% damage boost. Turn and hit the pack while the charge lasts.','A moonlit palace and blossom trees above a pool of thunderwater'],
  ['The Drowned Archive','Jump into a current to swim upward, then leap again above the stacks.','A blue whale glides between submerged shelves and jellyfish'],
@@ -194,7 +194,7 @@ drill.addEventListener('close',()=>{
 })
 drill.addEventListener('click',e=>{if(e.target===drill)drill.close()})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=022#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=038#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
