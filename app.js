@@ -1,7 +1,7 @@
 'use strict'
 const $=id=>document.getElementById(id)
 const heroes=[
- ["Aria","Tide lancer","Pull a pack into Undertow and cut through it with Riptide. Chain three spear strikes to catch a runner with the final throw.",2.56,"#6af5de"],
+ ["Aria","Tide lancer","Dash through a pack with Thread the Needle. Turn at three Flow and send Tidal Reversal through the survivors to heal and recover your dash faster.",2.56,"#6af5de"],
  ["Vespa","Crimson dancer","Slice through a wounded foe with Crosscut. A kill lets you dash again. Step sideways after casting Red thread to steer its returning blade.",14.86,"#ff889c"],
  ["Lyra","Moon archer","Leap clear with Backspring and line up a Star lance. Beyond 14 metres, the shot hits harder and scatters gold feathers.",18.49,"#cfb9ff"],
  ["Kaia","Sun breaker","Stun a charging pack with the first swing of Afterbeat. The second lands in the same spot. Drop Bastion to shelter your crew.",23.45,"#ffdc88"],
@@ -194,7 +194,7 @@ drill.addEventListener('close',()=>{
 })
 drill.addEventListener('click',e=>{if(e.target===drill)drill.close()})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=0310#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=0311#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
