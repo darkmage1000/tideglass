@@ -8,11 +8,11 @@
 <meta name="theme-color" content="#071a2a">
 <meta property="og:title" content="Tideglass · Wild Tides | Rising Pressure">
 <meta property="og:description" content="Take on a horde solo or bring three friends. The Windows playtest is open.">
-<meta property="og:image" content="https://raw.githubusercontent.com/darkmage1000/tideglass/main/media/social.jpg">
+<meta property="og:image" content="https://darkmage1000.github.io/tideglass/media/field313/social.jpg">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
-<link rel="preload" href="media/aria.webp?v=022" as="image">
-<link rel="stylesheet" href="style.css?v=022">
-<script src="app.js?v=0313" defer></script>
+<link rel="preload" href="media/field313/cover.webp" as="image">
+<link rel="stylesheet" href="style.css?v=0313film">
+<script src="app.js?v=0313film" defer></script>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" class="symbols"><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -23,12 +23,12 @@
 <header id="top"><nav class="shell" aria-label="Main">
 <a href="#top" class="brand"><img src="crest.svg" width="43" height="50" alt="">Tideglass</a>
 <button id="menu" aria-controls="navlinks" aria-expanded="false">Menu</button>
-<div id="navlinks"><a href="#heroes">Heroes</a><a href="#ascension">Outfits</a><a href="#worlds">Worlds</a><a href="#enemies">Enemies</a><a href="#crew">Co-op</a></div>
+<div id="navlinks"><a href="#heroes">Heroes</a><a href="#guardians">Bosses</a><a href="#ascension">Outfits</a><a href="#worlds">Worlds</a><a href="#crew">Co-op</a></div>
 <a class="small-cta" href="#play">Play now</a>
 </nav></header>
 <main id="main">
 <section id="intro" aria-labelledby="game">
-<img class="sky" src="media/aria.webp?v=022" alt="Aria draws her spear in front of the frost wyrm Nivara." width="2304" height="1296" fetchpriority="high">
+<img class="sky" src="media/field313/cover.webp" alt="Aevora spreads her clockwork wings above the Sidereal Ark." width="1888" height="1062" fetchpriority="high">
 <div class="shell masthead">
 <div class="mast-copy">
 <p class="kicker"><i></i> Main game · Windows v0.3.13</p>
@@ -36,50 +36,52 @@
 <p class="lead">Hunt across 12 islands, charge the waygate and call out its guardian. Stay for one more chest and the horde gets faster.</p>
 <div class="actions">
 <a class="cta" href="https://github.com/darkmage1000/tideglass/releases/latest/download/Tideglass-Wild-Tides-Windows.zip"><svg aria-hidden="true"><use href="#windows"/></svg>Download for Windows</a>
-<a class="watch" data-movie="0" href="media/playtest.mp4?v=022"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span>Watch the trailer</a>
+<a class="watch" data-film="wild-tides" href="media/field313/wild-tides.mp4"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span>Watch gameplay · 0:35</a>
 </div>
 <p class="caption">Action roguelite <b>◆</b> Solo or online co-op for up to four</p>
 </div>
 </div>
 </section>
-<section class="shell chapter" id="waygate" aria-labelledby="gate-title">
-<div class="introline"><div><p class="kicker">New in Rising Pressure</p><h2 id="gate-title">Call the guardian</h2></div><p>The islands have grown by 45%. After five minutes on an island, enemies move 35% faster. At seven, their hits deal 2.5× damage.</p></div>
-<div class="foes">
-<article><button data-photo="roster" data-caption="Each hero has three local solo saves."><img src="media/roster.webp?v=022" width="1600" height="900" loading="lazy" alt="Aria’s roster with three empty solo slots"></button><h3>Choose a save</h3><p>Pick a hero, cycle through three solo slots with <kbd>Tab</kbd> and press <kbd>Enter</kbd>. Try a different set of skills in an empty slot while keeping your best run.</p></article>
-<article><button data-photo="waygate-fight" data-caption="Lyra draws Star lance in Bellwind Vale. Follow the kill counter in the upper left."><img src="media/waygate-fight.webp?v=022" width="1280" height="720" loading="lazy" alt="Lyra aims a winged lance through the pack beneath the gate counter"></button><h3>Charge the gate</h3><p>Solo targets start at 16 kills in Bellwind Vale, 22 in the Glasswild and 28 in Vesper Caldera. In co-op, everyone contributes to a larger shared target.</p></article>
-<article><button data-photo="waygate" data-caption="The turquoise star marks an open waygate."><img src="media/waygate.webp?v=022" width="1600" height="900" loading="lazy" alt="Vespa follows the open waygate marker on the minimap"></button><h3>Open the passage</h3><p>Follow the gold star and press <kbd>F</kbd> at the gate to summon its guardian. Defeat it to stop new waves. Once the beacon turns turquoise, press <kbd>F</kbd> to travel even if enemies remain.</p></article>
-</div></section>
 <section class="chapter heroes shell" id="heroes">
-<div class="introline"><div><p class="kicker">The crew</p><h2>Pick your hero</h2></div><p>All six heroes are ready from the start, including Aurel and his greatsword. These five clips show an earlier playtest.</p></div>
-<div id="roster" class="selector" aria-label="Select a hero"></div>
+<div class="introline"><div><p class="kicker">Gameplay · Windows 0.3.13</p><h2>Pick your hero</h2></div><p>Six heroes, six ways through a crowd. These in-game demonstrations use staged encounters and selected relics so you can see how the skills work together.</p></div>
+<div id="roster" class="selector" role="group" aria-label="Select a hero"></div>
 <div class="profile">
-<figure><img id="heroImage" src="media/hero-aria.webp?v=022" alt="Aria holding her luminous spear" width="1100" height="1146" loading="lazy"></figure>
+<figure><img id="heroImage" src="media/field313/hero-aria.webp" alt="Aria holding her spear" width="1020" height="1061" loading="lazy"></figure>
 <div class="sheet" aria-live="polite">
 <p class="kicker" id="heroRole">Tide lancer</p>
-<h3 id="heroName">Aria</h3><p id="heroText">Skewer a pack, clip both flanks with the wake and spend Flow on a healing wave.</p>
-<div class="skills">
-<p class="kicker">Early playtest clips · Previous skills</p>
-<div class="skill-row" id="skillRow" role="group" aria-label="Inspect each technique"></div>
-<div class="move" aria-live="polite"><div><strong id="moveName"></strong><span id="moveType"></span></div>
-<p id="moveAction"></p><p id="moveForm" hidden></p>
-<div class="trials"><button type="button" id="tryMove"><svg aria-hidden="true"><use href="#play-glyph"/></svg><span>Play move</span></button>
-<button type="button" id="tryForm" hidden><svg aria-hidden="true"><use href="#play-glyph"/></svg><span>Play unlock</span></button></div></div>
-</div>
-<a class="text-action" id="heroClip" href="media/playtest.mp4?v=022" data-movie="2.56"><svg aria-hidden="true"><use href="#play-glyph"/></svg><span>Watch Aria fight</span></a><a id="portrait" hidden>View portrait</a>
+<h3 id="heroName">Aria</h3><p id="heroText">Drive through a pack with Thread the Needle. Turn at three Flow and send Tidal Reversal back through it.</p>
+<div class="payoff"><strong id="gain">18 → 25</strong><span id="detail">Wave damage with Thousandfold Current active</span></div>
+<div id="heroPreview"><a class="film" data-film="aria" href="media/field313/aria.mp4" aria-label="Watch Aria fight"><img alt="" loading="lazy" width="1600" height="900" src="media/field313/aria.webp"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span><span class="length">0:09</span></a></div>
+<a class="text-action" id="heroClip" href="media/field313/aria.mp4" data-film="aria"><svg aria-hidden="true"><use href="#play-glyph"/></svg><span>Watch Aria fight</span></a>
 </div></div>
 <div class="training">
 <div><p class="kicker">Techniques</p><h3>Choose your three</h3>
 <p>Each hero starts with three skills. Complete their challenges to earn three more, then pick three to bring on your next run. Your basic attack and ultimate are always available.</p>
 <p>Press <kbd>L</kbd> or the right trigger at hero selection. Pick a slot, browse moves and press <kbd>Enter</kbd> to equip one. Check a locked skill to see how to earn it.</p></div>
-<button class="room" data-photo="skills" data-caption="Nyx’s three equipped skills and the guardian seals that unlock alternate forms."><img src="media/skills.webp?v=022" alt="Inspect Nyx’s skill selection with Xbox controls" width="1600" height="900" loading="lazy"></button>
+<button class="room" data-photo="field313/skills" data-caption="Nyx’s starting loadout includes Storm Spire, Circuit Breaker and Switchstep."><img src="media/field313/skills.webp" alt="Inspect Nyx’s equipped skills and unlock challenges" width="1600" height="900" loading="lazy"></button>
 </div>
-<section id="ascension" aria-label="Ascended outfits">
+</section>
+<section class="shell chapter" id="guardians">
+<div class="introline"><div><p class="kicker">Gate encounters</p><h2>Meet the titans</h2></div><p>Every third gate has a fixed guardian. The others draw from seven bosses. Stay past the sixth gate to face Vorr in Infinity.</p></div>
+<div class="foes titan-clips">
+<article><a class="film" data-film="orun" href="media/field313/orun.mp4" aria-label="Watch Orun in battle"><img alt="" loading="lazy" width="1600" height="900" src="media/field313/gate-3.webp"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span><span class="length">0:08</span></a><p class="kicker">Gate 03 · Walking Citadel</p><h3>Orun</h3><p>Three pylons feed his shield. Watch Nyx roll through the barrage and turn Living Dynamo on a pylon.</p></article>
+<article><a class="film" data-film="aevora" href="media/field313/aevora.mp4" aria-label="Watch Aevora in battle"><img alt="" loading="lazy" width="1600" height="900" src="media/field313/gate-6.webp"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span><span class="length">0:10</span></a><p class="kicker">Gate 06 · Keeper of Hours</p><h3>Aevora</h3><p>Dodge the sweeping beams. When time starts to freeze, find the turquoise shadow behind a clock.</p></article>
+<article><a class="film" data-film="vorr" href="media/field313/vorr.mp4" aria-label="Watch Vorr in battle"><img alt="" loading="lazy" width="1600" height="900" src="media/field313/gate-9.webp"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span><span class="length">0:12</span></a><p class="kicker">Gate 09 · Eater of Suns</p><h3>Vorr</h3><p>Race the three heads to the falling suns. Catch at least two and Vorr staggers, taking 65% more damage.</p></article>
+</div></section>
+<section class="shell chapter" id="waygate" aria-labelledby="gate-title">
+<div class="introline"><div><p class="kicker">New in Rising Pressure</p><h2 id="gate-title">Call the guardian</h2></div><p>Fight through the patrols to charge the gate. After five minutes on an island, enemies move 35% faster. At seven, their hits deal 2.5× damage.</p></div>
+<div class="foes">
+<article><button data-photo="field313/roster" data-caption="Each hero has three local solo saves."><img src="media/field313/roster.webp" width="1600" height="900" loading="lazy" alt="Aurel’s roster with three empty solo slots"></button><h3>Choose a save</h3><p>Pick a hero, cycle through three solo slots with <kbd>Tab</kbd> and press <kbd>Enter</kbd>. Try a different set of skills in an empty slot while keeping your best run.</p></article>
+<article><button data-photo="field313/lyra" data-caption="Lyra draws Eye of the Moon in the Glasswild."><img src="media/field313/lyra.webp" width="1280" height="720" loading="lazy" alt="Lyra draws her winged bow in the Glasswild"></button><h3>Charge the gate</h3><p>Solo targets start at 16 kills in Bellwind Vale, 22 in the Glasswild and 28 in Vesper Caldera. In co-op, everyone contributes to a larger shared target.</p></article>
+<article><button data-photo="waygate" data-caption="The turquoise star marks an open waygate."><img src="media/waygate.webp?v=022" width="1600" height="900" loading="lazy" alt="Vespa follows the open waygate marker on the minimap"></button><h3>Open the passage</h3><p>Follow the gold star and press <kbd>F</kbd> at the gate to summon its guardian. Defeat it to stop new waves. Once the beacon turns turquoise, press <kbd>F</kbd> to travel even if enemies remain.</p></article>
+</div></section>
+<section class="shell" id="ascension" aria-label="Ascended outfits">
 <p class="kicker">Ascension &nbsp;·&nbsp; Victory outfits</p>
 <div id="wardrobes" class="selector" role="group" aria-label="Select a hero’s outfit"></div>
 <div class="turntable">
 <div class="stagewear">
-<video id="spin" width="900" height="1050" muted playsinline preload="none" poster="media/ascend-aria.webp?v=022" aria-label="Aria wearing Astral Tide" aria-describedby="weave"></video>
-<button type="button" id="viewStitch" data-photo="ascend-aria" data-caption="Aria in Astral Tide" aria-label="Enlarge the outfit portrait"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
+<video id="spin" width="900" height="1050" muted playsinline preload="none" poster="media/field313/ascend-aria.webp" aria-label="Aria wearing Astral Tide" aria-describedby="weave"></video>
+<button type="button" id="viewStitch" data-photo="field313/ascend-aria" data-caption="Aria in Astral Tide" aria-label="Enlarge the outfit portrait"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
 </div>
 <div class="transport">
 <button type="button" id="spinPlay"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#play-glyph"/></svg><span>Play turn</span></button>
@@ -91,9 +93,6 @@
 <p id="weave">Aria wears a trident crown and a shell of violet pearl. Her fins sweep back when she runs.</p>
 </div>
 <div class="earn"><h4>How to earn it</h4><p>Sail home alive with that hero. Your first chance comes after map three. Open the wardrobe with <kbd>O</kbd> to preview any outfit or pair it with a weapon skin.</p></div>
-</section>
-<div class="unlocks"><p>See the crew with their starting gear or their victory sets.</p><button class="text-action" data-photo="lineup" data-caption="Lyra, Vespa, Aria, Nyx and Kaia">View the five portraits</button></div>
-<button class="celestial" data-photo="celestial" data-caption="Ascension · Kaia, Nyx, Aria, Vespa and Lyra"><img src="media/celestial.webp?v=022" alt="Enlarge the five heroes in their earned Ascended outfits and weapon skins" width="2580" height="1080" loading="lazy"><span>Victory sets　＋</span></button>
 </section>
 <section class="worlds" id="worlds" aria-labelledby="mapTitle">
 <img id="mapImage" src="media/map-1.webp?v=022" width="1440" height="810" alt="Windmills and orchards in Bellwind Vale" loading="lazy">
@@ -114,7 +113,7 @@
 <div class="introline"><div><p class="kicker">Beyond the sixth gate</p><h2>Risk another world</h2></div><p>Sail home with a victory or carry every relic into Infinity. The six worlds you missed come first. Then all 12 shuffle as the hunt gets harder. Every third gate offers a way out.</p></div>
 <div class="foes">
 <article><button data-photo="pair" data-caption="Combine Wingstep and Afterimage to unlock Starstep."><img src="media/pair.webp?v=022" width="1600" height="900" loading="lazy" alt="Inspect the three relics in a chest"></button><h3>Find a pair</h3><p>Bind Wingstep to Afterimage and a perfect dodge blasts nearby enemies. Press T, then Tab, to see all six Constellations.</p></article>
-<article><button data-photo="burst" data-caption="Aria releases a wave of turquoise magic in Bellwind Vale."><img src="media/burst.webp?v=022" width="1600" height="900" loading="lazy" alt="Enlarge Aria’s Riptide attack and combat interface"></button><h3>Fight on the move</h3><p>String kills together to pick up speed. Jump again in midair, roll through a swing and spend your ultimate on the next wave.</p></article>
+<article><button data-photo="field313/aria" data-caption="Aria releases a wave of turquoise magic in Bellwind Vale."><img src="media/field313/aria.webp" width="1600" height="900" loading="lazy" alt="Enlarge Aria’s Tidal Reversal and combat interface"></button><h3>Fight on the move</h3><p>String kills together to pick up speed. Jump again in midair, roll through a swing and spend your ultimate on the next wave.</p></article>
 <article><button data-photo="podium" data-caption="The Hall of Tides with example scores. Each hero holds one place."><img src="media/podium.webp?v=022" width="1600" height="900" loading="lazy" alt="Enlarge the animated victory podium in the Hall of Tides"></button><h3>Take the top step</h3><p>Press P at hero selection to see your best runs. Each hero competes for first place by worlds cleared, then enemies slain.</p></article>
 </div></section>
 <section class="chapter shell" id="enemies">
@@ -124,16 +123,7 @@
 <article><button data-photo="mortar" data-caption="Tide Mortar"><img src="media/mortar.webp?v=022" width="1080" height="608" loading="lazy" alt="Inspect a Tide Mortar"></button><h3>Tide Mortar</h3><p>The cannon aims ahead of you. Change direction as the shot leaves the barrel, or dash through the beast while it charges.</p></article>
 <article><button data-photo="seer" data-caption="Blink Seer"><img src="media/seer.webp?v=022" width="1080" height="608" loading="lazy" alt="Inspect a Blink Seer"></button><h3>Blink Seer</h3><p>Watch for the violet ring. The Seer can vanish from the end of your spear and fire from a new angle.</p></article>
 </div>
-<div class="boss-band harbor">
-<button data-photo="korrak" data-caption="Korrak guards Saltwake Harbor"><img src="media/korrak.webp?v=022" width="1440" height="810" alt="A giant crab with a ship on its back and brass clasps on its claws" loading="lazy"></button>
-<div><p class="kicker">Saltwake Harbor</p><h3>Crack Korrak’s claws</h3><p>Wait for the tide, roll into the surf and ride straight into a claw. Break the clasps before the next broadside.</p>
-<a class="text-action" data-movie="27.06" href="media/playtest.mp4?v=022#t=27.06"><svg aria-hidden="true"><use href="#play-glyph"/></svg>Kaia takes on Korrak</a></div>
-</div>
-<div class="boss-band">
-<button data-photo="nivara" data-caption="Nivara, the frost wyrm"><img src="media/nivara.webp?v=022" width="1400" height="788" alt="Enlarge the frost wyrm encounter" loading="lazy"></button>
-<div><p class="kicker">Gates 3, 6 and 9</p><h3>When time stops</h3><p>Break Orun’s pylons at gate 3. At gate 6, shelter behind a clock before Aevora freezes time. At gate 9, catch the falling suns before they heal Vorr. The other gates shuffle seven guardians.</p>
-<button class="text-action" data-photo="cover" data-caption="The turquoise wedge behind a clock shelters you during Time Fracture.">See where to take cover</button></div>
-</div></section>
+</section>
 <section class="coop" id="crew"><div class="shell chapter">
 <div class="introline"><div><p class="kicker">Online co-op · Playtest</p><h2>Set the house rules</h2></div><p>Start with four relics and a charged ultimate. Double the gold. Or dare your friends to take on faster enemies without healing flasks.</p></div>
 <button class="crew-shot" data-photo="squad" data-caption="Four heroes fighting in Saltwake Harbor"><img src="media/squad.webp?v=022" width="1600" height="900" loading="lazy" alt="Enlarge a four-hero party fighting together in Saltwake Harbor"></button>
@@ -165,14 +155,6 @@
 </div></section>
 </main>
 <footer><div class="shell"><a class="brand" href="#top"><img src="crest.svg" width="32" height="38" alt="">Tideglass</a><a href="https://github.com/darkmage1000/tideglass/issues">Report a bug</a><a href="https://github.com/darkmage1000/tideglass/releases">All releases</a></div></footer>
-<dialog id="viewer"><form method="dialog"><button aria-label="Close">×</button></form><video controls playsinline preload="none" poster="media/spin.webp?v=022" src="media/playtest.mp4?v=022" hidden><track kind="captions" srclang="en" label="English" src="media/action.vtt?v=022"></video><img id="expanded" alt="" hidden><p></p></dialog>
-<dialog id="drill" aria-labelledby="castHero castName">
-<div class="drill-head"><span id="castHero"></span><span id="castCount"></span></div><form method="dialog"><button aria-label="Close technique">×</button></form>
-<video id="castFilm" controls playsinline preload="none" aria-describedby="castTip"></video>
-<div class="drill-entry" aria-live="polite"><h3 id="castName"></h3><p id="castTip"></p></div>
-<div class="drill-tools"><button type="button" id="prevCast" aria-label="Previous technique">←</button>
-<button type="button" id="swapCast" hidden></button>
-<button type="button" id="castSlow" aria-pressed="false">½ speed</button>
-<button type="button" id="nextCast" aria-label="Next technique">→</button></div>
-</dialog>
+<dialog id="viewer"><form method="dialog"><button aria-label="Close">×</button></form><video controls playsinline preload="none" hidden></video><img id="expanded" alt="" hidden><p></p></dialog>
+
 </body></html>
