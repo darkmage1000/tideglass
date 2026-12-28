@@ -194,7 +194,7 @@ drill.addEventListener('close',()=>{
 })
 drill.addEventListener('click',e=>{if(e.target===drill)drill.close()})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=038#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=039#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
