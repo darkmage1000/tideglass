@@ -49,7 +49,7 @@ function selector(id,rows,select){
  apply(Math.max(0,rows.findIndex(([name])=>slug(name)===chosen)))
 }
 const films='media/field313/'
-const filmNames={'wild-tides':'Wild Tides · Six heroes and three titans',orun:'Gate 3 · Nyx vs Orun',aevora:'Gate 6 · Lyra vs Aevora',vorr:'Gate 9 · Aria vs Vorr'}
+const filmNames={dodges:'Evasive Footwork · All six dodges','wild-tides':'Wild Tides · Six heroes and three titans',orun:'Gate 3 · Nyx vs Orun',aevora:'Gate 6 · Lyra vs Aevora',vorr:'Gate 9 · Aria vs Vorr'}
 for(const [name,role] of heroes)filmNames[slug(name)]=name+' · '+role
 selector('roster',heroes,([name,role,description,gain,detail,color,duration])=>{
  const id=slug(name)
@@ -97,7 +97,7 @@ $('worlds').addEventListener('touchend',e=>{
 },{passive:true})
 $('worlds').addEventListener('touchcancel',()=>{startPoint=null})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=0323#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=0324#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -129,7 +129,7 @@ document.querySelectorAll('[data-film]').forEach(a=>a.addEventListener('click',e
  const id=a.dataset.film
  video.replaceChildren()
  video.src=a.href
- const base=heroes.some(([name])=>slug(name)===id)?reels:films
+ const base=id==='dodges'||heroes.some(([name])=>slug(name)===id)?reels:films
  video.poster=base+(id==='wild-tides'?'cover':id)+'.webp'
  video.setAttribute('aria-label',filmNames[id])
  const track=document.createElement('track')
