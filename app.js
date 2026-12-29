@@ -1,11 +1,12 @@
 'use strict'
 const $=id=>document.getElementById(id)
-const heroes=[["Aria","Tide lancer","Drive through the pack with Thread the Needle, then turn at three Flow. Watch Tidal Reversal hit the same enemy type before and after Thousandfold Current.","18 → 25","Wave damage with the ultimate’s 40% skill boost.","#6af5de","0:09"],
-["Vespa","Crimson dancer","Forge blades with sweeping cuts. Spin them around you with Rose Guard, then let Red Queen send a sword after every enemy you hit.","5 blades","At full stock, Rose Guard spins eight blades at twice the hit rate.","#ff98ab","0:07"],
-["Lyra","Moon archer","Pin the front line with Volley. Follow with the longbow, then draw Eye of the Moon and loose five piercing shots as you back away.","+50%","Arrow damage against pinned or snared targets.","#dfbfff","0:06"],
-["Kaia","Sun breaker","Raise an anvil and bat it straight through the crowd. Build Heat with hammer blows, then take the controls of the Lion Engine.","3rd hit","Trip Hammer braces Kaia as she drives the maul down.","#ffdc88","0:05"],
-["Nyx","Storm witch","Plant a Storm Spire and bounce Twin Sparks between enemies. Spend their charges with Circuit Breaker, then steer Living Dynamo through the survivors.","3 charges","Circuit Breaker stuns light enemies at full charge.","#88dfff","0:07"],
-["Aurel","Fallen sun","Throw Firewheel through the pack and tear up the ground with Earthsplitter. Living Inferno turns every third swing into a fiery ground strike.","+4 damage","Living Inferno adds four damage to sword strikes for ten seconds.","#ffac7c","0:07"]]
+const heroes=[["Aria", "Tide lancer", "Carry Sovereign’s Banner into the crowd. Call the captain at full Flow, then dive into the opening your guards create.", "3 Flow", "Spend full Flow to add a shield captain to the formation.", "#6af5de", "0:18"],
+["Vespa", "Crimson dancer", "Carve a path on Blade Ride and tap again to vault. Catch the survivors in Snapjaw, then spend your forged blades on Guillotine.", "5 blades", "At full stock, Guillotine calls down five swords.", "#ff98ab", "0:20"],
+["Lyra", "Moon archer", "Set a trap across the lane. While the pack is snared, loose a shot with your phantom bows or fire Skybreaker straight through the ranks.", "+50%", "Arrow damage against pinned or snared targets.", "#dfbfff", "0:22"],
+["Kaia", "Sun breaker", "Bat a Magma Core through the front rank. Cut off the survivors with Worldbreaker or build momentum with a chained hammer.", "4 turns", "Tap Walking Catastrophe again to end the spin with a slam.", "#ffdc88", "0:26"],
+["Nyx", "Storm witch", "Link a pack with Static Bond. Let your orbiting sparks pick at their health while Prism Ward turns incoming hits into lightning.", "6 foes", "Static Bond shares 22% of the damage between linked foes.", "#88dfff", "0:17"],
+["Aurel", "Fallen sun", "Call two molten hounds. Flip out of the fight, let the hounds heat your sword and tap again to return with a cleave.", "+5 seconds", "Each red-hot hit adds a second to Living Inferno, up to five.", "#ffac7c", "0:15"]]
+const reels='media/pact/'
 const maps=[
  ['Bellwind Vale','Pull the pack through the orchard and cross the mill stream for a burst of stamina.','Windmills and orchards in Bellwind Vale'],
  ['The Glasswild','Sprint across the frozen river to outrun the pack. Use an air jump to turn back on the hunters.','An aurora over a frozen valley'],
@@ -61,11 +62,11 @@ selector('roster',heroes,([name,role,description,gain,detail,color,duration])=>{
  $('gain').textContent=gain
  $('detail').textContent=detail
  const preview=$('heroPreview')
- preview.querySelector('img').src=films+id+'.webp'
+ preview.querySelector('img').src=reels+id+'.webp'
  preview.querySelector('.length').textContent=duration
  for(const a of [preview.querySelector('a'),$('heroClip')]){
   a.dataset.film=id
-  a.href=films+id+'.mp4'
+  a.href=reels+id+'.mp4'
   a.setAttribute('aria-label','Watch '+name+' fight')
  }
  $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
@@ -96,7 +97,7 @@ $('worlds').addEventListener('touchend',e=>{
 },{passive:true})
 $('worlds').addEventListener('touchcancel',()=>{startPoint=null})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=0313gallery#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=0323#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -128,10 +129,11 @@ document.querySelectorAll('[data-film]').forEach(a=>a.addEventListener('click',e
  const id=a.dataset.film
  video.replaceChildren()
  video.src=a.href
- video.poster=films+(id==='wild-tides'?'cover':id)+'.webp'
+ const base=heroes.some(([name])=>slug(name)===id)?reels:films
+ video.poster=base+(id==='wild-tides'?'cover':id)+'.webp'
  video.setAttribute('aria-label',filmNames[id])
  const track=document.createElement('track')
- Object.assign(track,{kind:'captions',srclang:'en',label:'English',src:films+id+'.vtt'})
+ Object.assign(track,{kind:'captions',srclang:'en',label:'English',src:base+id+'.vtt'})
  video.append(track)
  show(filmNames[id],true)
  video.play().catch(()=>{})
