@@ -49,7 +49,7 @@ function selector(id,rows,select){
  apply(Math.max(0,rows.findIndex(([name])=>slug(name)===chosen)))
 }
 const films='media/field313/'
-const filmNames={jumps:'Second Wind · All six jumps',dodges:'Evasive Footwork · All six dodges','wild-tides':'Wild Tides · Six heroes and three titans',orun:'Gate 3 · Nyx vs Orun',aevora:'Gate 6 · Lyra vs Aevora',vorr:'Gate 9 · Aria vs Vorr'}
+const filmNames={opening:'First Light · Vespa in Bellwind Vale',jumps:'Second Wind · All six jumps',dodges:'Evasive Footwork · All six dodges','wild-tides':'Wild Tides · Gameplay highlights and staged fights',orun:'Gate 3 · Nyx vs Orun',aevora:'Gate 6 · Lyra vs Aevora',vorr:'Gate 9 · Aria vs Vorr'}
 for(const [name,role] of heroes)filmNames[slug(name)]=name+' · '+role
 selector('roster',heroes,([name,role,description,gain,detail,color,duration])=>{
  const id=slug(name)
@@ -67,9 +67,12 @@ selector('roster',heroes,([name,role,description,gain,detail,color,duration])=>{
  for(const a of [preview.querySelector('a'),$('heroClip')]){
   a.dataset.film=id
   a.href=reels+id+'.mp4'
-  a.setAttribute('aria-label','Watch '+name+' fight')
+  a.setAttribute('aria-label','Watch '+name+'’s unlocks')
  }
- $('heroClip').querySelector('span').textContent='Watch '+name+' fight'
+ $('heroClip').querySelector('span').textContent='Watch '+name+'’s unlocks'
+ $('starterClip').dataset.film=id
+ $('starterClip').href='media/first-light/'+id+'.mp4'
+ $('starterClip').querySelector('span').textContent='Watch '+name+'’s starting skills'
 })
 selector('atlas',maps,([name,text,alt],i)=>{
  $('mapImage').src=films+'map-'+(i+1)+'.webp'
@@ -97,7 +100,7 @@ $('worlds').addEventListener('touchend',e=>{
 },{passive:true})
 $('worlds').addEventListener('touchcancel',()=>{startPoint=null})
 $('copyPC').onclick=async()=>{
- const link='https://darkmage1000.github.io/tideglass/?v=0325#play'
+ const link='https://darkmage1000.github.io/tideglass/?v=0326#play'
  try {
   await navigator.clipboard.writeText(link)
   $('copied').textContent='Link copied'
@@ -129,11 +132,11 @@ document.querySelectorAll('[data-film]').forEach(a=>a.addEventListener('click',e
  const id=a.dataset.film
  video.replaceChildren()
  video.src=a.href
- const base=id==='jumps'||id==='dodges'||heroes.some(([name])=>slug(name)===id)?reels:films
- video.poster=base+(id==='wild-tides'?'cover':id)+'.webp'
+ const base=a.href.slice(0,-4)
+ video.poster=base+'.webp'
  video.setAttribute('aria-label',filmNames[id])
  const track=document.createElement('track')
- Object.assign(track,{kind:'captions',srclang:'en',label:'English',src:base+id+'.vtt'})
+ Object.assign(track,{kind:'captions',srclang:'en',label:'English',src:base+'.vtt'})
  video.append(track)
  show(filmNames[id],true)
  video.play().catch(()=>{})
