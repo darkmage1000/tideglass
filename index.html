@@ -11,8 +11,8 @@
 <meta property="og:image" content="https://darkmage1000.github.io/tideglass/media/field313/social.jpg">
 <link rel="icon" href="crest.svg" type="image/svg+xml">
 <link rel="preload" href="media/field313/cover.webp" as="image">
-<link rel="stylesheet" href="style.css?v=0313film">
-<script src="app.js?v=0326" defer></script>
+<link rel="stylesheet" href="style.css?v=0326-stars">
+<script src="app.js?v=0326-stars" defer></script>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" class="symbols"><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -23,7 +23,7 @@
 <header id="top"><nav class="shell" aria-label="Main">
 <a href="#top" class="brand"><img src="crest.svg" width="43" height="50" alt="">Tideglass</a>
 <button id="menu" aria-controls="navlinks" aria-expanded="false">Menu</button>
-<div id="navlinks"><a href="#heroes">Heroes</a><a href="#guardians">Bosses</a><a href="#ascension">Outfits</a><a href="#worlds">Worlds</a><a href="#crew">Co-op</a></div>
+<div id="navlinks"><a href="#heroes">Heroes</a><a href="#relics">Relics</a><a href="#guardians">Bosses</a><a href="#ascension">Outfits</a><a href="#worlds">Worlds</a><a href="#crew">Co-op</a></div>
 <a class="small-cta" href="#play">Play now</a>
 </nav></header>
 <main id="main">
@@ -49,7 +49,7 @@
 <a class="film" data-film="opening" href="media/first-light/opening.mp4" aria-label="Watch Vespa start a run in Bellwind Vale"><img alt="" loading="lazy" width="1280" height="720" src="media/first-light/opening.webp"><span class="play"><svg aria-hidden="true"><use href="#play-glyph"/></svg></span><span class="length">0:26</span></a>
 </section>
 <section class="chapter heroes shell" id="heroes">
-<div class="introline"><div><p class="kicker">Skill showcase</p><h2>Pick your hero</h2></div><p><strong style="color:var(--aqua)">Combine chest upgrades to unlock new effects.</strong> Pair Wingstep with Afterimage to unlock Starstep, which makes every perfect roll damage nearby enemies.</p></div>
+<div class="introline"><div><p class="kicker">Skill showcase</p><h2>Pick your hero</h2></div><p>Compare starting skills and unlocks, then combine chest upgrades to unlock new effects.<a class="text-action" href="#relics">Explore all six relic pairs <span aria-hidden="true">↓</span></a></p></div>
 <div id="roster" class="selector" role="group" aria-label="Select a hero"></div>
 <div class="profile">
 <figure><img id="heroImage" src="media/field313/hero-aria.webp" alt="Aria holding her spear" width="1020" height="1061" loading="lazy"></figure>
@@ -70,6 +70,22 @@
 <a class="text-action" id="dodges" data-film="dodges" href="media/pact/dodges.mp4"><svg aria-hidden="true"><use href="#play-glyph"/></svg><span>Watch all six dodges · 0:27</span></a></div>
 <button class="room" data-photo="field313/skills" data-caption="Nyx’s starting loadout includes Storm Spire, Circuit Breaker and Switchstep."><img src="media/field313/skills.webp" alt="Inspect Nyx’s equipped skills and unlock challenges" width="1600" height="900" loading="lazy"></button>
 </div>
+</section>
+<section class="shell chapter" id="relics" aria-labelledby="pair-title">
+<div class="introline"><div><p class="kicker">Chest upgrades</p><h2 id="pair-title">Constellations</h2></div><p>Find both relics in a pair to unlock a new power. You keep both upgrades and the bonus effect for the rest of your run.</p></div>
+<div class="selector" id="pairList" role="group" aria-label="Choose a Constellation"></div>
+<div class="recipe">
+<div class="pair-copy" aria-live="polite" aria-atomic="true">
+<div class="ingredients">
+<figure><img id="firstIcon" width="106" height="106" loading="lazy" alt=""><figcaption id="firstRelic"></figcaption></figure>
+<span aria-hidden="true">+</span>
+<figure><img id="secondIcon" width="106" height="106" loading="lazy" alt=""><figcaption id="secondRelic"></figcaption></figure>
+</div>
+<h3 id="powerName"></h3><p id="powerText"></p>
+</div>
+<button type="button" id="powerView" data-photo="" data-caption=""><img id="powerShot" width="1600" height="900" loading="lazy" alt=""><span aria-hidden="true">⤢</span></button>
+</div>
+<p class="caption">In a run, press <kbd>T</kbd> and use <kbd>Tab</kbd> to find Constellations and check your pairs.</p>
 </section>
 <section class="shell chapter" id="guardians">
 <div class="introline"><div><p class="kicker">Gate encounters</p><h2>Meet the titans</h2></div><p>Every third gate has a fixed guardian. The others draw from seven bosses. Stay past the sixth gate to face Vorr in Infinity.</p></div>

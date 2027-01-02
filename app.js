@@ -45,9 +45,33 @@ function selector(id,rows,select){
   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
   select(rows[i],i)
  }
- const chosen=incoming.get(id==='roster'?'hero':id==='wardrobes'?'look':'map')
+ const chosen=incoming.get(id==='roster'?'hero':id==='wardrobes'?'look':id==='pairList'?'pair':'map')
  apply(Math.max(0,rows.findIndex(([name])=>slug(name)===chosen)))
 }
+// Names, icon IDs and effects follow voyage.gd and constellations.gd.
+const pairs=[
+ ['Phoenix','Wildfire',9,'Last light',11,'When Last light saves you from a lethal hit, the blast deals 20 damage to every enemy within 9 meters.','Aurel spreads wings of light as the blast hits the surrounding horde.'],
+ ['Starstep','Wingstep',3,'Afterimage',14,'Every perfect roll deals 6 damage to all enemies within 5 meters.','A ring of light spreads out from Vespa as she dodges through the pack.'],
+ ['Heartguard','Heartstone',4,'Red coral',7,'Drink a healing flask to gain 1.5 seconds of protection and recover 40 stamina.','Golden shields form on either side of Kaia.'],
+ ['Stormcall','Storm prism',8,'Night pearl',12,'Your ultimate strikes up to four enemies within 16 meters for 8 damage each. Some heroes use Fault Core, Moonwing or Hellfire Crown in place of Storm prism.','Four bolts of lightning strike the enemies around Nyx.'],
+ ['Starfall','Far reach',0,'Halo shard',10,'A perfect dodge pulls small enemies within 7 meters toward you. Follow up with a sweeping attack.','A glowing spiral draws a pack of enemies toward Aria.'],
+ ['Moonwell','Moon dial',5,'Sea glass',6,'Use your ultimate to instantly refresh the equipped skill with the most time left on its cooldown.','A violet sigil circles Lyra as Moonwell refreshes a skill.']
+]
+selector('pairList',pairs,([name,a,ai,b,bi,effect,description])=>{
+ const stem='stars/'+slug(name)
+ $('firstIcon').src='media/stars/'+ai+'.webp'
+ $('secondIcon').src='media/stars/'+bi+'.webp'
+ $('firstRelic').textContent=a
+ $('secondRelic').textContent=b
+ $('powerName').textContent=name
+ $('powerText').textContent=effect
+ $('powerShot').src='media/'+stem+'.webp'
+ $('powerShot').alt=description
+ const view=$('powerView')
+ view.dataset.photo=stem
+ view.dataset.caption=name+' · '+description
+ view.setAttribute('aria-label','Enlarge '+name+' in action')
+})
 const films='media/field313/'
 const filmNames={opening:'First Light · Vespa in Bellwind Vale',jumps:'Second Wind · All six jumps',dodges:'Evasive Footwork · All six dodges','wild-tides':'Wild Tides · Gameplay highlights and staged fights',orun:'Gate 3 · Nyx vs Orun',aevora:'Gate 6 · Lyra vs Aevora',vorr:'Gate 9 · Aria vs Vorr'}
 for(const [name,role] of heroes)filmNames[slug(name)]=name+' · '+role
